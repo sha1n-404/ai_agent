@@ -1,0 +1,101 @@
+{
+  "timestamp": "2025-11-12_00-52-05",
+  "http_code": 201,
+  "message": "",
+  "payload": {
+    "type": "LOT",
+    "categoryId": 128,
+    "subCategoryId": 452,
+    "price": "499",
+    "isActive": true,
+    "availability": 999999,
+    "goods": [],
+    "deliveryTime": {
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      },
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      }
+    },
+    "basicAttributes": [
+      {
+        "id": "5c1cd16d-7b3e-470a-b589-7129cd627f6a",
+        "optionId": "1a987982-fc8f-4954-bf02-2fb94568f27d"
+      },
+      {
+        "id": "af2c3751-7fb3-4d82-8b05-ef0bb5350d1f",
+        "optionId": "c3d52dc5-4f57-4405-b8e5-8bbf8dfb98d3"
+      }
+    ],
+    "numericAttributes": [
+      {
+        "id": "7cc92a2c-87a5-46ad-a3a2-6e39a989faab",
+        "numericValue": 4999
+      }
+    ],
+    "descriptions": {
+      "rus": {
+        "briefDescription": "wafafsfas",
+        "description": "faafsfsaasfasf"
+      }
+    },
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически."
+  },
+  "response": {
+    "id": 84883,
+    "type": "LOT",
+    "price": "499.00000",
+    "priceType": "DEFAULT",
+    "availability": 999999,
+    "descriptions": {
+      "rus": {
+        "description": "faafsfsaasfasf",
+        "briefDescription": "wafafsfas"
+      }
+    },
+    "deliveryTime": {
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      },
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      }
+    },
+    "attributes": [
+      {
+        "id": "5c1cd16d-7b3e-470a-b589-7129cd627f6a",
+        "optionId": "1a987982-fc8f-4954-bf02-2fb94568f27d"
+      },
+      {
+        "id": "af2c3751-7fb3-4d82-8b05-ef0bb5350d1f",
+        "optionId": "c3d52dc5-4f57-4405-b8e5-8bbf8dfb98d3"
+      },
+      {
+        "id": "7cc92a2c-87a5-46ad-a3a2-6e39a989faab",
+        "numericValue": 4999
+      }
+    ],
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически.",
+    "minOrderPrice": null,
+    "profilePosition": null,
+    "instantDelivery": false,
+    "goods": [],
+    "isActive": true,
+    "isHidden": false,
+    "isProfileVisibleOnly": false,
+    "images": [],
+    "userId": 100920,
+    "gameId": 10,
+    "categoryId": 128,
+    "subCategoryId": 452,
+    "createdAt": "2025-11-11T22:52:03.011Z",
+    "updatedAt": "2025-11-11T22:52:03.011Z",
+    "bumpedAt": null,
+    "lastBumpedAt": null
+  }
+}

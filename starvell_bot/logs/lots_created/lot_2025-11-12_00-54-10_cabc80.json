@@ -1,0 +1,42 @@
+{
+  "timestamp": "2025-11-12_00-54-10",
+  "http_code": 400,
+  "message": "Атрибут \"Наличие особой скидки\" обязателен!",
+  "payload": {
+    "type": "LOT",
+    "categoryId": 136,
+    "subCategoryId": 465,
+    "price": "499",
+    "isActive": true,
+    "availability": 999999,
+    "goods": [],
+    "deliveryTime": {
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      },
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      }
+    },
+    "basicAttributes": [
+      {
+        "id": "55f36515-77a2-47a9-a122-ac6b801b540f",
+        "optionId": "5d218118-58fd-4ab5-b04f-6b784c22d338"
+      }
+    ],
+    "numericAttributes": [],
+    "descriptions": {
+      "rus": {
+        "briefDescription": "brawlpass",
+        "description": "asgfasfgasgg"
+      }
+    },
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически."
+  },
+  "response": {
+    "success": false,
+    "message": "Атрибут \"Наличие особой скидки\" обязателен!"
+  }
+}

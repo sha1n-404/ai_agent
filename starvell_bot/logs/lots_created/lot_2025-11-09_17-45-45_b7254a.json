@@ -1,0 +1,25 @@
+{
+  "timestamp": "2025-11-09_17-45-45",
+  "http_code": 400,
+  "message": "Некорректная цена",
+  "payload": {
+    "type": "LOT",
+    "categoryId": 133,
+    "subCategoryId": 460,
+    "price": 9999.0,
+    "isActive": true,
+    "availability": 999999,
+    "goods": [],
+    "descriptions": {
+      "rus": {
+        "briefDescription": "бойцы туда сюда",
+        "description": "тест бойцы"
+      }
+    },
+    "postPaymentMessage": "Спасибо за покупку!"
+  },
+  "response": {
+    "success": false,
+    "message": "Некорректная цена"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "timestamp": "2025-11-12_00-53-30",
+  "http_code": 201,
+  "message": "",
+  "payload": {
+    "type": "LOT",
+    "categoryId": 132,
+    "subCategoryId": null,
+    "price": "4999",
+    "isActive": true,
+    "availability": 999999,
+    "goods": [],
+    "deliveryTime": {
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      },
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      }
+    },
+    "basicAttributes": [],
+    "numericAttributes": [
+      {
+        "id": "81f887f9-e72b-483c-946a-8bffaccb1f42",
+        "numericValue": 49999
+      },
+      {
+        "id": "1f0d7af0-073e-4168-aba7-04c4e66063fa",
+        "numericValue": 123
+      }
+    ],
+    "descriptions": {
+      "rus": {
+        "briefDescription": "лоу пст",
+        "description": "афыфыафыаафы"
+      }
+    },
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически."
+  },
+  "response": {
+    "id": 84884,
+    "type": "LOT",
+    "price": "4999.00000",
+    "priceType": "DEFAULT",
+    "availability": 999999,
+    "descriptions": {
+      "rus": {
+        "description": "афыфыафыаафы",
+        "briefDescription": "лоу пст"
+      }
+    },
+    "deliveryTime": {
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      },
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      }
+    },
+    "attributes": [
+      {
+        "id": "81f887f9-e72b-483c-946a-8bffaccb1f42",
+        "numericValue": 49999
+      },
+      {
+        "id": "1f0d7af0-073e-4168-aba7-04c4e66063fa",
+        "numericValue": 123
+      }
+    ],
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически.",
+    "minOrderPrice": null,
+    "profilePosition": null,
+    "instantDelivery": false,
+    "goods": [],
+    "isActive": true,
+    "isHidden": false,
+    "isProfileVisibleOnly": false,
+    "images": [],
+    "userId": 100920,
+    "gameId": 10,
+    "categoryId": 132,
+    "subCategoryId": null,
+    "createdAt": "2025-11-11T22:53:27.353Z",
+    "updatedAt": "2025-11-11T22:53:27.353Z",
+    "bumpedAt": null,
+    "lastBumpedAt": null
+  }
+}

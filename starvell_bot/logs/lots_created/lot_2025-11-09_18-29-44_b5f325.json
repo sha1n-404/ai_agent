@@ -1,0 +1,42 @@
+{
+  "timestamp": "2025-11-09_18-29-44",
+  "http_code": 400,
+  "message": "Нельзя создать предложения отличного типа, чем у категории",
+  "payload": {
+    "type": "LOT",
+    "categoryId": 1,
+    "subCategoryId": null,
+    "price": "499",
+    "isActive": true,
+    "availability": 999999,
+    "goods": [],
+    "deliveryTime": {
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      },
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      }
+    },
+    "basicAttributes": [
+      {
+        "id": "ab22c00b-70bf-494f-8860-380e90d3318c",
+        "optionId": "28e1b579-8836-446a-857d-86b2a61672bd"
+      }
+    ],
+    "numericAttributes": [],
+    "descriptions": {
+      "rus": {
+        "briefDescription": "аыфа",
+        "description": "фыаафыфыаыаф"
+      }
+    },
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически."
+  },
+  "response": {
+    "success": false,
+    "message": "Нельзя создать предложения отличного типа, чем у категории"
+  }
+}

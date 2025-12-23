@@ -1,0 +1,74 @@
+{
+  "timestamp": "2025-11-09_18-29-28",
+  "http_code": 201,
+  "message": "",
+  "payload": {
+    "type": "LOT",
+    "categoryId": 146,
+    "subCategoryId": 499,
+    "price": "228",
+    "isActive": true,
+    "availability": 999999,
+    "goods": [],
+    "deliveryTime": {
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      },
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      }
+    },
+    "basicAttributes": [],
+    "numericAttributes": [],
+    "descriptions": {
+      "rus": {
+        "briefDescription": "gay 1488",
+        "description": "allah babah"
+      }
+    },
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически."
+  },
+  "response": {
+    "id": 83101,
+    "type": "LOT",
+    "price": "228.00000",
+    "priceType": "DEFAULT",
+    "availability": 999999,
+    "descriptions": {
+      "rus": {
+        "description": "allah babah",
+        "briefDescription": "gay 1488"
+      }
+    },
+    "deliveryTime": {
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      },
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      }
+    },
+    "attributes": [],
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически.",
+    "minOrderPrice": null,
+    "profilePosition": null,
+    "instantDelivery": false,
+    "goods": [],
+    "isActive": true,
+    "isHidden": false,
+    "isProfileVisibleOnly": false,
+    "images": [],
+    "userId": 100920,
+    "gameId": 11,
+    "categoryId": 146,
+    "subCategoryId": 499,
+    "createdAt": "2025-11-09T16:29:28.319Z",
+    "updatedAt": "2025-11-09T16:29:28.319Z",
+    "bumpedAt": null,
+    "lastBumpedAt": null
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "timestamp": "2025-11-09_18-18-03",
+  "http_code": 201,
+  "message": "",
+  "payload": {
+    "type": "LOT",
+    "categoryId": 129,
+    "subCategoryId": null,
+    "price": "4999",
+    "isActive": true,
+    "availability": 999999,
+    "goods": [],
+    "deliveryTime": {
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      },
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      }
+    },
+    "basicAttributes": [
+      {
+        "id": "9267f464-1144-4e3d-8596-6cb8bb800178",
+        "optionId": "ef69de7b-225b-4f54-b180-8ebf4062c48c"
+      },
+      {
+        "id": "10a02727-36a8-4a63-b552-c05e8ec68c95",
+        "optionId": "b48ff59c-c138-4b70-b92a-f5368ba7d7dd"
+      }
+    ],
+    "numericAttributes": [],
+    "descriptions": {
+      "rus": {
+        "briefDescription": "(тут типо дисплей имя)",
+        "description": "полное описание"
+      }
+    },
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически."
+  },
+  "response": {
+    "id": 83087,
+    "type": "LOT",
+    "price": "4999.00000",
+    "priceType": "DEFAULT",
+    "availability": 999999,
+    "descriptions": {
+      "rus": {
+        "description": "полное описание",
+        "briefDescription": "(тут типо дисплей имя)"
+      }
+    },
+    "deliveryTime": {
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      },
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      }
+    },
+    "attributes": [
+      {
+        "id": "9267f464-1144-4e3d-8596-6cb8bb800178",
+        "optionId": "ef69de7b-225b-4f54-b180-8ebf4062c48c"
+      },
+      {
+        "id": "10a02727-36a8-4a63-b552-c05e8ec68c95",
+        "optionId": "b48ff59c-c138-4b70-b92a-f5368ba7d7dd"
+      }
+    ],
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически.",
+    "minOrderPrice": null,
+    "profilePosition": null,
+    "instantDelivery": false,
+    "goods": [],
+    "isActive": true,
+    "isHidden": false,
+    "isProfileVisibleOnly": false,
+    "images": [],
+    "userId": 100920,
+    "gameId": 10,
+    "categoryId": 129,
+    "subCategoryId": null,
+    "createdAt": "2025-11-09T16:18:02.786Z",
+    "updatedAt": "2025-11-09T16:18:02.786Z",
+    "bumpedAt": null,
+    "lastBumpedAt": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "timestamp": "2025-11-12_09-25-18",
+  "http_code": 400,
+  "message": "Атрибут \"Способ пополнения\" обязателен!",
+  "payload": {
+    "type": "LOT",
+    "categoryId": 128,
+    "subCategoryId": 438,
+    "price": "499",
+    "isActive": true,
+    "availability": 999999,
+    "goods": [],
+    "deliveryTime": {
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      },
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      }
+    },
+    "basicAttributes": [
+      {
+        "id": "5c1cd16d-7b3e-470a-b589-7129cd627f6a",
+        "optionId": "1a987982-fc8f-4954-bf02-2fb94568f27d"
+      }
+    ],
+    "numericAttributes": [],
+    "descriptions": {
+      "rus": {
+        "briefDescription": "test API!",
+        "description": "test apiiii"
+      }
+    },
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически."
+  },
+  "response": {
+    "success": false,
+    "message": "Атрибут \"Способ пополнения\" обязателен!"
+  }
+}

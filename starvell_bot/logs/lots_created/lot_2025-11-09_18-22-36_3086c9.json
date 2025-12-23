@@ -1,0 +1,51 @@
+{
+  "timestamp": "2025-11-09_18-22-36",
+  "http_code": 400,
+  "message": "Текст содержит запрещённые слова",
+  "payload": {
+    "type": "LOT",
+    "categoryId": 128,
+    "subCategoryId": 444,
+    "price": "499",
+    "isActive": true,
+    "availability": 999999,
+    "goods": [
+      {
+        "login": "login",
+        "password": "password"
+      }
+    ],
+    "deliveryTime": {
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      },
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      }
+    },
+    "basicAttributes": [
+      {
+        "id": "5c1cd16d-7b3e-470a-b589-7129cd627f6a",
+        "optionId": "1a987982-fc8f-4954-bf02-2fb94568f27d"
+      },
+      {
+        "id": "af2c3751-7fb3-4d82-8b05-ef0bb5350d1f",
+        "optionId": "c3d52dc5-4f57-4405-b8e5-8bbf8dfb98d3"
+      }
+    ],
+    "numericAttributes": [],
+    "descriptions": {
+      "rus": {
+        "briefDescription": "gemi",
+        "description": "asrfasfasfasfsafsafasf"
+      }
+    },
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически."
+  },
+  "response": {
+    "success": false,
+    "message": "Текст содержит запрещённые слова"
+  }
+}

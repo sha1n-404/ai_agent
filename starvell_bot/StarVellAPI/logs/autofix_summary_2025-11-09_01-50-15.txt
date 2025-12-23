@@ -1,0 +1,1956 @@
+==== StarVell API AutoFix Report ====
+Дата: 2025-11-09_01-50-15
+Всего: 487
+Успехов: 374
+Мягких: 0
+Ошибок: 113
+Исключений: 0
+
+[FAIL] Cat 128 / Sub 438 — Тест V2: brawl-stars.gems.30 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 128 / Sub 442 — Тест V2: brawl-stars.gems.80 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 128 / Sub 450 — Тест V2: brawl-stars.gems.110 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 128 / Sub 439 — Тест V2: brawl-stars.gems.170 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 128 / Sub 443 — Тест V2: brawl-stars.gems.200 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 128 / Sub 444 — Тест V2: brawl-stars.gems.250 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 128 / Sub 440 — Тест V2: brawl-stars.gems.360 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 128 / Sub 445 — Тест V2: brawl-stars.gems.530 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 128 / Sub 446 — Тест V2: brawl-stars.gems.720 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 128 / Sub 441 — Тест V2: brawl-stars.gems.950 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 128 / Sub 448 — Тест V2: brawl-stars.gems.1310 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 128 / Sub 449 — Тест V2: brawl-stars.gems.2000 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 128 / Sub 447 — Тест V2: brawl-stars.gems.4000 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 128 / Sub 451 — Тест V2: brawl-stars.gems.Особая акция
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 128 / Sub 452 — Тест V2: brawl-stars.gems.Другое количество
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[SUCCESS] Cat 132 / Sub None — Тест V2: brawl-stars.accounts
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[FAIL] Cat 136 / Sub 465 — Тест V2: brawl-stars.brawl-pass.Brawl Pass
+   Msg: Максимальное количество лотов для выставления в варианте «С заходом в игру (Supercell ID)» составляет 2
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 136 / Sub 466 — Тест V2: brawl-stars.brawl-pass.Brawl Pass Plus
+   Msg: Максимальное количество лотов для выставления в варианте «С заходом в игру (Supercell ID)» составляет 2
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 136 / Sub 467 — Тест V2: brawl-stars.brawl-pass.Улучшение до Brawl Pass Plus
+   Msg: Максимальное количество лотов для выставления в варианте «С заходом в игру (Supercell ID)» составляет 2
+   HTTP: 400, Retry: 0
+
+[SUCCESS] Cat 129 / Sub None — Тест V2: brawl-stars.pro-pass
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[FAIL] Cat 133 / Sub 460 — Тест V2: brawl-stars.donate.Бойцы
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 133 / Sub 459 — Тест V2: brawl-stars.donate.Скины
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 133 / Sub 462 — Тест V2: brawl-stars.donate.Боец + скин
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 133 / Sub 461 — Тест V2: brawl-stars.donate.Гиперзаряд
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 133 / Sub 463 — Тест V2: brawl-stars.donate.Пины
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 133 / Sub 458 — Тест V2: brawl-stars.donate.Ресурсы
+   Msg: Максимальное количество лотов для выставления в варианте «Блинги» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 133 / Sub 464 — Тест V2: brawl-stars.donate.Особая акция
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 130 / Sub None — Тест V2: brawl-stars.trophy-boost
+   Msg: Максимальное количество лотов для выставления в варианте «0-10000 (цена за 1000 кубков)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 134 / Sub None — Тест V2: brawl-stars.rang-boost
+   Msg: Максимальное количество лотов для выставления в варианте «0-10» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 131 / Sub None — Тест V2: brawl-stars.other-boost
+   Msg: Максимальное количество лотов для выставления в варианте «Буст уровней Brawl Pass» составляет 1
+   HTTP: 400, Retry: 0
+
+[SUCCESS] Cat 135 / Sub None — Тест V2: brawl-stars.quests
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 137 / Sub None — Тест V2: brawl-stars.clubs
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 138 / Sub 454 — Тест V2: brawl-stars.design.Аватарка
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 138 / Sub 453 — Тест V2: brawl-stars.design.Баннер
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 138 / Sub 455 — Тест V2: brawl-stars.design.Паки для дизайна
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 138 / Sub 456 — Тест V2: brawl-stars.design.Видео-монтаж
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 138 / Sub 457 — Тест V2: brawl-stars.design.Другое
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 139 / Sub None — Тест V2: brawl-stars.other
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[FAIL] Cat 1 / Sub None — Тест V2: roblox.robux
+   Msg: Нельзя создать предложения отличного типа, чем у категории
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 36 / Sub None — Тест V2: roblox.gamepasses
+   Msg: Нельзя создать предложения отличного типа, чем у категории
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 64 — Тест V2: roblox.packages.40 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 65 — Тест V2: roblox.packages.80 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 66 — Тест V2: roblox.packages.200 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 67 — Тест V2: roblox.packages.400 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 333 — Тест V2: roblox.packages.500 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 69 — Тест V2: roblox.packages.800 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 70 — Тест V2: roblox.packages.1000 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 71 — Тест V2: roblox.packages.1200 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 72 — Тест V2: roblox.packages.1700 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 334 — Тест V2: roblox.packages.2000 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 73 — Тест V2: roblox.packages.2100 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 74 — Тест V2: roblox.packages.2500 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 75 — Тест V2: roblox.packages.3600 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 76 — Тест V2: roblox.packages.4500 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 77 — Тест V2: roblox.packages.10000 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 78 — Тест V2: roblox.packages.22500 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 40 / Sub 79 — Тест V2: roblox.packages.Другое количество
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 38 — Тест V2: roblox.gift-cards.100 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 39 — Тест V2: roblox.gift-cards.200 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 40 — Тест V2: roblox.gift-cards.300 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 41 — Тест V2: roblox.gift-cards.400 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 42 — Тест V2: roblox.gift-cards.450 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 43 — Тест V2: roblox.gift-cards.500 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 44 — Тест V2: roblox.gift-cards.600 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 45 — Тест V2: roblox.gift-cards.800 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 46 — Тест V2: roblox.gift-cards.1000 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 47 — Тест V2: roblox.gift-cards.1200 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 48 — Тест V2: roblox.gift-cards.1400 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 49 — Тест V2: roblox.gift-cards.1700 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 50 — Тест V2: roblox.gift-cards.2000 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 51 — Тест V2: roblox.gift-cards.2200 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 52 — Тест V2: roblox.gift-cards.2400 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 53 — Тест V2: roblox.gift-cards.2700 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 54 — Тест V2: roblox.gift-cards.3200 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 55 — Тест V2: roblox.gift-cards.3600 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 56 — Тест V2: roblox.gift-cards.4000 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 57 — Тест V2: roblox.gift-cards.4500 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 58 — Тест V2: roblox.gift-cards.5000 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 59 — Тест V2: roblox.gift-cards.6000 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 60 — Тест V2: roblox.gift-cards.7000 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 61 — Тест V2: roblox.gift-cards.10000 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 62 — Тест V2: roblox.gift-cards.13000 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 39 / Sub 63 — Тест V2: roblox.gift-cards.22500 робуксов
+   Msg: Краткое описание не поддерживается в этом типе оффера
+   HTTP: 400, Retry: 0
+
+[SUCCESS] Cat 37 / Sub 33 — Тест V2: roblox.premium.Premium 450
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 37 / Sub 34 — Тест V2: roblox.premium.Premium 1000
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 37 / Sub 35 — Тест V2: roblox.premium.Premium 2200
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[FAIL] Cat 38 / Sub 36 — Тест V2: roblox.accounts.Продажа
+   Msg: Атрибут "Voice chat" обязателен!
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 38 / Sub 37 — Тест V2: roblox.accounts.Аренда
+   Msg: Атрибут "Voice chat" обязателен!
+   HTTP: 400, Retry: 0
+
+[SUCCESS] Cat 41 / Sub 80 — Тест V2: roblox.skins.Аксессуары
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 41 / Sub 81 — Тест V2: roblox.skins.Промокоды
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 41 / Sub 326 — Тест V2: roblox.skins.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 41 / Sub 82 — Тест V2: roblox.skins.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 162 / Sub 553 — Тест V2: roblox.limiteds.Шляпы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 162 / Sub 554 — Тест V2: roblox.limiteds.Лица
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 162 / Sub 555 — Тест V2: roblox.limiteds.Волосы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 162 / Sub 556 — Тест V2: roblox.limiteds.Аксессуары
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 162 / Sub 557 — Тест V2: roblox.limiteds.Gears
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 162 / Sub 558 — Тест V2: roblox.limiteds.Шея
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 162 / Sub 559 — Тест V2: roblox.limiteds.Плечи
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 162 / Sub 560 — Тест V2: roblox.limiteds.Перед
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 162 / Sub 561 — Тест V2: roblox.limiteds.Зад
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 162 / Sub 562 — Тест V2: roblox.limiteds.Талия
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 42 / Sub None — Тест V2: roblox.prime-gaming
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 43 / Sub 87 — Тест V2: roblox.studio.Плейсы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 43 / Sub 83 — Тест V2: roblox.studio.Модели
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 43 / Sub 84 — Тест V2: roblox.studio.Скриптинг
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 43 / Sub 85 — Тест V2: roblox.studio.Билдинг
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 43 / Sub 512 — Тест V2: roblox.studio.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 43 / Sub 86 — Тест V2: roblox.studio.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 150 / Sub 507 — Тест V2: roblox.services.Войс-чат
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 150 / Sub 508 — Тест V2: roblox.services.Друг для игры
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 150 / Sub 509 — Тест V2: roblox.services.Обучение
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 150 / Sub 510 — Тест V2: roblox.services.Дизайн скина
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 150 / Sub 511 — Тест V2: roblox.services.Другое
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 2 / Sub 8 — Тест V2: roblox.other.Коды
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 2 / Sub 9 — Тест V2: roblox.other.Гайды
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 2 / Sub 10 — Тест V2: roblox.other.VIP-сервер
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 2 / Sub 332 — Тест V2: roblox.other.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 2 / Sub 11 — Тест V2: roblox.other.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 112 / Sub 392 — Тест V2: roblox.99-nights-in-the-forest.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 112 / Sub 393 — Тест V2: roblox.99-nights-in-the-forest.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 112 / Sub 394 — Тест V2: roblox.99-nights-in-the-forest.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 112 / Sub 395 — Тест V2: roblox.99-nights-in-the-forest.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 112 / Sub 396 — Тест V2: roblox.99-nights-in-the-forest.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 44 / Sub 88 — Тест V2: roblox.adopt-me.Питомцы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 44 / Sub 89 — Тест V2: roblox.adopt-me.Яйца
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 44 / Sub 91 — Тест V2: roblox.adopt-me.Зелья
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 44 / Sub 90 — Тест V2: roblox.adopt-me.Транспорт
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 44 / Sub 92 — Тест V2: roblox.adopt-me.Баксы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 44 / Sub 93 — Тест V2: roblox.adopt-me.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 44 / Sub 94 — Тест V2: roblox.adopt-me.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 44 / Sub 95 — Тест V2: roblox.adopt-me.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 45 / Sub 96 — Тест V2: roblox.anime-adventures.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 45 / Sub 340 — Тест V2: roblox.anime-adventures.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 45 / Sub 97 — Тест V2: roblox.anime-adventures.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 45 / Sub 98 — Тест V2: roblox.anime-adventures.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 45 / Sub 99 — Тест V2: roblox.anime-adventures.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 119 / Sub 426 — Тест V2: roblox.anime-crusaders.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 119 / Sub 427 — Тест V2: roblox.anime-crusaders.Акккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 119 / Sub 428 — Тест V2: roblox.anime-crusaders.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 119 / Sub 429 — Тест V2: roblox.anime-crusaders.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 141 / Sub 468 — Тест V2: roblox.anime-eternal.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 141 / Sub 469 — Тест V2: roblox.anime-eternal.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 141 / Sub 470 — Тест V2: roblox.anime-eternal.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 141 / Sub 471 — Тест V2: roblox.anime-eternal.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 141 / Sub 472 — Тест V2: roblox.anime-eternal.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 47 / Sub 109 — Тест V2: roblox.anime-last-stand.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 47 / Sub 341 — Тест V2: roblox.anime-last-stand.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 47 / Sub 110 — Тест V2: roblox.anime-last-stand.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 47 / Sub 111 — Тест V2: roblox.anime-last-stand.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 47 / Sub 112 — Тест V2: roblox.anime-last-stand.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 49 / Sub 113 — Тест V2: roblox.anime-vanguards.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 49 / Sub 342 — Тест V2: roblox.anime-vanguards.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 49 / Sub 114 — Тест V2: roblox.anime-vanguards.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 49 / Sub 115 — Тест V2: roblox.anime-vanguards.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 49 / Sub 116 — Тест V2: roblox.anime-vanguards.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 103 / Sub 305 — Тест V2: roblox.arise-crossover.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 103 / Sub 343 — Тест V2: roblox.arise-crossover.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 103 / Sub 306 — Тест V2: roblox.arise-crossover.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 103 / Sub 307 — Тест V2: roblox.arise-crossover.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 103 / Sub 308 — Тест V2: roblox.arise-crossover.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 107 / Sub 336 — Тест V2: roblox.all-star-tower-defense.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 107 / Sub 344 — Тест V2: roblox.all-star-tower-defense.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 107 / Sub 337 — Тест V2: roblox.all-star-tower-defense.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 107 / Sub 338 — Тест V2: roblox.all-star-tower-defense.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 107 / Sub 339 — Тест V2: roblox.all-star-tower-defense.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 52 / Sub 121 — Тест V2: roblox.attack-on-titan-revolution.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 52 / Sub 122 — Тест V2: roblox.attack-on-titan-revolution.Валюта
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 52 / Sub 425 — Тест V2: roblox.attack-on-titan-revolution.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 52 / Sub 123 — Тест V2: roblox.attack-on-titan-revolution.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 52 / Sub 124 — Тест V2: roblox.attack-on-titan-revolution.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 52 / Sub 125 — Тест V2: roblox.attack-on-titan-revolution.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 53 / Sub 126 — Тест V2: roblox.aut.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 53 / Sub 345 — Тест V2: roblox.aut.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 53 / Sub 127 — Тест V2: roblox.aut.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 53 / Sub 128 — Тест V2: roblox.aut.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 53 / Sub 129 — Тест V2: roblox.aut.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 54 / Sub 346 — Тест V2: roblox.basketball-zero.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 54 / Sub 130 — Тест V2: roblox.basketball-zero.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 54 / Sub 131 — Тест V2: roblox.basketball-zero.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 54 / Sub 132 — Тест V2: roblox.basketball-zero.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 55 / Sub 133 — Тест V2: roblox.bee-swarm-simulator.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 55 / Sub 134 — Тест V2: roblox.bee-swarm-simulator.Стикеры
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 55 / Sub 135 — Тест V2: roblox.bee-swarm-simulator.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 55 / Sub 136 — Тест V2: roblox.bee-swarm-simulator.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 55 / Sub 137 — Тест V2: roblox.bee-swarm-simulator.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 56 / Sub 138 — Тест V2: roblox.blade-ball.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 56 / Sub 139 — Тест V2: roblox.blade-ball.Монеты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 56 / Sub 347 — Тест V2: roblox.blade-ball.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 56 / Sub 140 — Тест V2: roblox.blade-ball.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 56 / Sub 141 — Тест V2: roblox.blade-ball.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 56 / Sub 142 — Тест V2: roblox.blade-ball.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 3 / Sub 1 — Тест V2: roblox.blox-fruits.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 3 / Sub 143 — Тест V2: roblox.blox-fruits.Белли
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 3 / Sub 348 — Тест V2: roblox.blox-fruits.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 3 / Sub 3 — Тест V2: roblox.blox-fruits.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 3 / Sub 6 — Тест V2: roblox.blox-fruits.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 3 / Sub 5 — Тест V2: roblox.blox-fruits.VIP-сервер
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 3 / Sub 7 — Тест V2: roblox.blox-fruits.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 57 / Sub 349 — Тест V2: roblox.blue-lock-rivals.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 57 / Sub 144 — Тест V2: roblox.blue-lock-rivals.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 57 / Sub 145 — Тест V2: roblox.blue-lock-rivals.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 57 / Sub 146 — Тест V2: roblox.blue-lock-rivals.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 100 / Sub 292 — Тест V2: roblox.bubble-gum-simulator-infinity.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 100 / Sub 350 — Тест V2: roblox.bubble-gum-simulator-infinity.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 100 / Sub 293 — Тест V2: roblox.bubble-gum-simulator-infinity.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 100 / Sub 294 — Тест V2: roblox.bubble-gum-simulator-infinity.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 100 / Sub 295 — Тест V2: roblox.bubble-gum-simulator-infinity.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 58 / Sub 147 — Тест V2: roblox.counter-blox.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 58 / Sub 148 — Тест V2: roblox.counter-blox.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 58 / Sub 149 — Тест V2: roblox.counter-blox.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 58 / Sub 150 — Тест V2: roblox.counter-blox.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 59 / Sub 151 — Тест V2: roblox.creatures-of-sonaria.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 59 / Sub 152 — Тест V2: roblox.creatures-of-sonaria.Грибы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 59 / Sub 153 — Тест V2: roblox.creatures-of-sonaria.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 59 / Sub 154 — Тест V2: roblox.creatures-of-sonaria.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 59 / Sub 155 — Тест V2: roblox.creatures-of-sonaria.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 60 / Sub 156 — Тест V2: roblox.criminality.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 60 / Sub 351 — Тест V2: roblox.criminality.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 60 / Sub 157 — Тест V2: roblox.criminality.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 60 / Sub 158 — Тест V2: roblox.criminality.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 60 / Sub 159 — Тест V2: roblox.criminality.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 61 / Sub 160 — Тест V2: roblox.da-hood.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 61 / Sub 161 — Тест V2: roblox.da-hood.Деньги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 61 / Sub 352 — Тест V2: roblox.da-hood.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 61 / Sub 162 — Тест V2: roblox.da-hood.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 61 / Sub 163 — Тест V2: roblox.da-hood.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 61 / Sub 164 — Тест V2: roblox.da-hood.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 102 / Sub 300 — Тест V2: roblox.dead-rails.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 102 / Sub 301 — Тест V2: roblox.dead-rails.Поезда
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 102 / Sub 302 — Тест V2: roblox.dead-rails.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 102 / Sub 303 — Тест V2: roblox.dead-rails.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 102 / Sub 304 — Тест V2: roblox.dead-rails.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 62 / Sub 165 — Тест V2: roblox.death-ball.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 62 / Sub 166 — Тест V2: roblox.death-ball.Гемы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 62 / Sub 353 — Тест V2: roblox.death-ball.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 62 / Sub 167 — Тест V2: roblox.death-ball.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 62 / Sub 168 — Тест V2: roblox.death-ball.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 62 / Sub 169 — Тест V2: roblox.death-ball.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 63 / Sub 170 — Тест V2: roblox.deepwoken.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 63 / Sub 171 — Тест V2: roblox.deepwoken.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 63 / Sub 172 — Тест V2: roblox.deepwoken.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 63 / Sub 173 — Тест V2: roblox.deepwoken.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 64 / Sub 174 — Тест V2: roblox.fisch.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 64 / Sub 175 — Тест V2: roblox.fisch.Валюта
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 64 / Sub 354 — Тест V2: roblox.fisch.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 64 / Sub 176 — Тест V2: roblox.fisch.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 64 / Sub 177 — Тест V2: roblox.fisch.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 64 / Sub 178 — Тест V2: roblox.fisch.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 117 / Sub 416 — Тест V2: roblox.fish-it.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 117 / Sub 417 — Тест V2: roblox.fish-it.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 117 / Sub 418 — Тест V2: roblox.fish-it.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 117 / Sub 419 — Тест V2: roblox.fish-it.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 117 / Sub 420 — Тест V2: roblox.fish-it.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 115 / Sub 407 — Тест V2: roblox.forsaken.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 115 / Sub 408 — Тест V2: roblox.forsaken.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 115 / Sub 409 — Тест V2: roblox.forsaken.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 115 / Sub 410 — Тест V2: roblox.forsaken.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 113 / Sub 397 — Тест V2: roblox.garden-tower-defense.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 113 / Sub 398 — Тест V2: roblox.garden-tower-defense.Семена
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 113 / Sub 399 — Тест V2: roblox.garden-tower-defense.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 113 / Sub 400 — Тест V2: roblox.garden-tower-defense.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 113 / Sub 401 — Тест V2: roblox.garden-tower-defense.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 113 / Sub 402 — Тест V2: roblox.garden-tower-defense.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 66 / Sub 184 — Тест V2: roblox.ghoul-re.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 66 / Sub 355 — Тест V2: roblox.ghoul-re.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 66 / Sub 185 — Тест V2: roblox.ghoul-re.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 66 / Sub 186 — Тест V2: roblox.ghoul-re.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 66 / Sub 187 — Тест V2: roblox.ghoul-re.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 109 / Sub 379 — Тест V2: roblox.goalbound.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 109 / Sub 380 — Тест V2: roblox.goalbound.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 109 / Sub 381 — Тест V2: roblox.goalbound.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 109 / Sub 382 — Тест V2: roblox.goalbound.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 67 / Sub 188 — Тест V2: roblox.grand-piece-online.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 67 / Sub 356 — Тест V2: roblox.grand-piece-online.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 67 / Sub 191 — Тест V2: roblox.grand-piece-online.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 67 / Sub 189 — Тест V2: roblox.grand-piece-online.Peli
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 67 / Sub 190 — Тест V2: roblox.grand-piece-online.Bounty
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 67 / Sub 193 — Тест V2: roblox.grand-piece-online.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 67 / Sub 192 — Тест V2: roblox.grand-piece-online.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 101 / Sub 296 — Тест V2: roblox.grow-a-garden.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 101 / Sub 331 — Тест V2: roblox.grow-a-garden.Игровая валюта
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 101 / Sub 357 — Тест V2: roblox.grow-a-garden.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 101 / Sub 297 — Тест V2: roblox.grow-a-garden.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 101 / Sub 298 — Тест V2: roblox.grow-a-garden.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 101 / Sub 299 — Тест V2: roblox.grow-a-garden.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 110 / Sub 383 — Тест V2: roblox.ink-game.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 110 / Sub 384 — Тест V2: roblox.ink-game.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 110 / Sub 385 — Тест V2: roblox.ink-game.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 110 / Sub 386 — Тест V2: roblox.ink-game.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 69 / Sub 197 — Тест V2: roblox.jailbreak.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 69 / Sub 198 — Тест V2: roblox.jailbreak.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 69 / Sub 199 — Тест V2: roblox.jailbreak.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 69 / Sub 200 — Тест V2: roblox.jailbreak.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 70 / Sub 201 — Тест V2: roblox.jujutsu-infinite.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 70 / Sub 358 — Тест V2: roblox.jujutsu-infinite.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 70 / Sub 202 — Тест V2: roblox.jujutsu-infinite.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 70 / Sub 203 — Тест V2: roblox.jujutsu-infinite.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 70 / Sub 204 — Тест V2: roblox.jujutsu-infinite.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 71 / Sub 205 — Тест V2: roblox.jujutsu-shenanigans.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 71 / Sub 359 — Тест V2: roblox.jujutsu-shenanigans.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 71 / Sub 206 — Тест V2: roblox.jujutsu-shenanigans.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 71 / Sub 207 — Тест V2: roblox.jujutsu-shenanigans.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 71 / Sub 208 — Тест V2: roblox.jujutsu-shenanigans.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 72 / Sub 209 — Тест V2: roblox.king-legacy.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 72 / Sub 360 — Тест V2: roblox.king-legacy.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 72 / Sub 210 — Тест V2: roblox.king-legacy.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 72 / Sub 211 — Тест V2: roblox.king-legacy.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 72 / Sub 212 — Тест V2: roblox.king-legacy.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 73 / Sub 213 — Тест V2: roblox.mm2.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 73 / Sub 514 — Тест V2: roblox.mm2.Сеты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 73 / Sub 515 — Тест V2: roblox.mm2.Ножи
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 73 / Sub 516 — Тест V2: roblox.mm2.Пистолеты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 73 / Sub 517 — Тест V2: roblox.mm2.Питомцы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 73 / Sub 214 — Тест V2: roblox.mm2.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 73 / Sub 215 — Тест V2: roblox.mm2.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 73 / Sub 216 — Тест V2: roblox.mm2.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 160 / Sub 548 — Тест V2: roblox.nft-battle.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 160 / Sub 551 — Тест V2: roblox.nft-battle.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 160 / Sub 547 — Тест V2: roblox.nft-battle.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 160 / Sub 549 — Тест V2: roblox.nft-battle.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 160 / Sub 552 — Тест V2: roblox.nft-battle.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 74 / Sub 217 — Тест V2: roblox.pet-simulator-99.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 74 / Sub 219 — Тест V2: roblox.pet-simulator-99.Питомцы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 74 / Sub 218 — Тест V2: roblox.pet-simulator-99.Бриллианты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 74 / Sub 361 — Тест V2: roblox.pet-simulator-99.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 74 / Sub 220 — Тест V2: roblox.pet-simulator-99.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 74 / Sub 221 — Тест V2: roblox.pet-simulator-99.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 74 / Sub 222 — Тест V2: roblox.pet-simulator-99.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 75 / Sub 223 — Тест V2: roblox.pets-go.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 75 / Sub 224 — Тест V2: roblox.pets-go.Гемы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 75 / Sub 225 — Тест V2: roblox.pets-go.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 75 / Sub 226 — Тест V2: roblox.pets-go.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 75 / Sub 227 — Тест V2: roblox.pets-go.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 120 / Sub 430 — Тест V2: roblox.plants-vs-brainrots.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 120 / Sub 431 — Тест V2: roblox.plants-vs-brainrots.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 120 / Sub 432 — Тест V2: roblox.plants-vs-brainrots.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 120 / Sub 433 — Тест V2: roblox.plants-vs-brainrots.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 120 / Sub 434 — Тест V2: roblox.plants-vs-brainrots.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 118 / Sub 421 — Тест V2: roblox.racket-rivals.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 118 / Sub 422 — Тест V2: roblox.racket-rivals.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 118 / Sub 423 — Тест V2: roblox.racket-rivals.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 118 / Sub 424 — Тест V2: roblox.racket-rivals.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 77 / Sub 362 — Тест V2: roblox.rivals.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 77 / Sub 234 — Тест V2: roblox.rivals.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 77 / Sub 235 — Тест V2: roblox.rivals.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 77 / Sub 236 — Тест V2: roblox.rivals.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 79 / Sub 242 — Тест V2: roblox.sols-rng.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 79 / Sub 364 — Тест V2: roblox.sols-rng.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 79 / Sub 243 — Тест V2: roblox.sols-rng.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 79 / Sub 244 — Тест V2: roblox.sols-rng.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 79 / Sub 245 — Тест V2: roblox.sols-rng.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 80 / Sub 246 — Тест V2: roblox.spongebob-tower-defense.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 80 / Sub 365 — Тест V2: roblox.spongebob-tower-defense.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 80 / Sub 247 — Тест V2: roblox.spongebob-tower-defense.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 80 / Sub 248 — Тест V2: roblox.spongebob-tower-defense.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 80 / Sub 249 — Тест V2: roblox.spongebob-tower-defense.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 105 / Sub 322 — Тест V2: roblox.steal-a-brainrot.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 105 / Sub 366 — Тест V2: roblox.steal-a-brainrot.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 105 / Sub 323 — Тест V2: roblox.steal-a-brainrot.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 105 / Sub 324 — Тест V2: roblox.steal-a-brainrot.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 105 / Sub 435 — Тест V2: roblox.steal-a-brainrot.VIP-Сервер
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 105 / Sub 325 — Тест V2: roblox.steal-a-brainrot.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 81 / Sub 367 — Тест V2: roblox.the-strongest-battlegrounds.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 81 / Sub 250 — Тест V2: roblox.the-strongest-battlegrounds.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 81 / Sub 251 — Тест V2: roblox.the-strongest-battlegrounds.VIP-Сервер
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 81 / Sub 252 — Тест V2: roblox.the-strongest-battlegrounds.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 81 / Sub 253 — Тест V2: roblox.the-strongest-battlegrounds.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 104 / Sub 316 — Тест V2: roblox.the-wild-west.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 104 / Sub 317 — Тест V2: roblox.the-wild-west.Золото
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 104 / Sub 368 — Тест V2: roblox.the-wild-west.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 104 / Sub 318 — Тест V2: roblox.the-wild-west.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 104 / Sub 319 — Тест V2: roblox.the-wild-west.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 104 / Sub 320 — Тест V2: roblox.the-wild-west.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 82 / Sub 310 — Тест V2: roblox.toilet-tower-defense.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 82 / Sub 311 — Тест V2: roblox.toilet-tower-defense.Ящики
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 82 / Sub 312 — Тест V2: roblox.toilet-tower-defense.Гемы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 82 / Sub 369 — Тест V2: roblox.toilet-tower-defense.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 82 / Sub 313 — Тест V2: roblox.toilet-tower-defense.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 82 / Sub 314 — Тест V2: roblox.toilet-tower-defense.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 82 / Sub 315 — Тест V2: roblox.toilet-tower-defense.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 83 / Sub 254 — Тест V2: roblox.tower-defense-simulator.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 83 / Sub 370 — Тест V2: roblox.tower-defense-simulator.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 83 / Sub 255 — Тест V2: roblox.tower-defense-simulator.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 83 / Sub 256 — Тест V2: roblox.tower-defense-simulator.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 83 / Sub 257 — Тест V2: roblox.tower-defense-simulator.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 114 / Sub 403 — Тест V2: roblox.type-soul.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 114 / Sub 513 — Тест V2: roblox.type-soul.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 114 / Sub 404 — Тест V2: roblox.type-soul.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 114 / Sub 405 — Тест V2: roblox.type-soul.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 114 / Sub 406 — Тест V2: roblox.type-soul.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 84 / Sub 258 — Тест V2: roblox.untitled-boxing-game.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 84 / Sub 260 — Тест V2: roblox.untitled-boxing-game.Спины
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 84 / Sub 259 — Тест V2: roblox.untitled-boxing-game.Деньги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 84 / Sub 261 — Тест V2: roblox.untitled-boxing-game.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 84 / Sub 262 — Тест V2: roblox.untitled-boxing-game.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 84 / Sub 263 — Тест V2: roblox.untitled-boxing-game.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 68 / Sub 371 — Тест V2: roblox.volleyball-legends.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 68 / Sub 194 — Тест V2: roblox.volleyball-legends.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 68 / Sub 195 — Тест V2: roblox.volleyball-legends.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 68 / Sub 196 — Тест V2: roblox.volleyball-legends.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 108 / Sub 373 — Тест V2: roblox.war-tycoon.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 108 / Sub 374 — Тест V2: roblox.war-tycoon.Медали
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 108 / Sub 375 — Тест V2: roblox.war-tycoon.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 108 / Sub 376 — Тест V2: roblox.war-tycoon.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 108 / Sub 377 — Тест V2: roblox.war-tycoon.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 108 / Sub 378 — Тест V2: roblox.war-tycoon.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 85 / Sub 264 — Тест V2: roblox.your-bizzare-adventure.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 85 / Sub 265 — Тест V2: roblox.your-bizzare-adventure.Игровая валюта
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 85 / Sub 266 — Тест V2: roblox.your-bizzare-adventure.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 85 / Sub 267 — Тест V2: roblox.your-bizzare-adventure.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 85 / Sub 268 — Тест V2: roblox.your-bizzare-adventure.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 86 / Sub 269 — Тест V2: roblox.other-games.Предметы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 86 / Sub 270 — Тест V2: roblox.other-games.Игровая валюта
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 86 / Sub 372 — Тест V2: roblox.other-games.Геймпассы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 86 / Sub 271 — Тест V2: roblox.other-games.Аккаунты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 86 / Sub 272 — Тест V2: roblox.other-games.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 86 / Sub 273 — Тест V2: roblox.other-games.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[FAIL] Cat 155 / Sub 518 — Тест V2: clash-of-clans.gems.80 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 155 / Sub 519 — Тест V2: clash-of-clans.gems.160 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 155 / Sub 520 — Тест V2: clash-of-clans.gems.240 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 155 / Sub 521 — Тест V2: clash-of-clans.gems.500 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 155 / Sub 522 — Тест V2: clash-of-clans.gems.1200 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 155 / Sub 523 — Тест V2: clash-of-clans.gems.1700 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 155 / Sub 524 — Тест V2: clash-of-clans.gems.2500 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 155 / Sub 525 — Тест V2: clash-of-clans.gems.3700 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 155 / Sub 526 — Тест V2: clash-of-clans.gems.6500 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 155 / Sub 527 — Тест V2: clash-of-clans.gems.9000 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 155 / Sub 528 — Тест V2: clash-of-clans.gems.10000 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 155 / Sub 529 — Тест V2: clash-of-clans.gems.14000 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 155 / Sub 530 — Тест V2: clash-of-clans.gems.28000 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 155 / Sub 531 — Тест V2: clash-of-clans.gems.Особая акция
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 155 / Sub 532 — Тест V2: clash-of-clans.gems.Другое количество
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 15
+   HTTP: 400, Retry: 0
+
+[SUCCESS] Cat 157 / Sub None — Тест V2: clash-of-clans.accounts
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 153 / Sub 533 — Тест V2: clash-of-clans.gold-pass.Начальный пропуск
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 153 / Sub 534 — Тест V2: clash-of-clans.gold-pass.Золотой пропуск
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 153 / Sub 535 — Тест V2: clash-of-clans.gold-pass.Пропуск события
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 158 / Sub 536 — Тест V2: clash-of-clans.donate.Внешний вид
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[FAIL] Cat 158 / Sub 537 — Тест V2: clash-of-clans.donate.Пропуск события
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 2
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 158 / Sub 538 — Тест V2: clash-of-clans.donate.Наборы
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 2
+   HTTP: 400, Retry: 0
+
+[SUCCESS] Cat 158 / Sub 539 — Тест V2: clash-of-clans.donate.Набор строителя
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[FAIL] Cat 158 / Sub 540 — Тест V2: clash-of-clans.donate.Медали события
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 2
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 158 / Sub 541 — Тест V2: clash-of-clans.donate.Наборы ратуши
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 2
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 158 / Sub 542 — Тест V2: clash-of-clans.donate.Особые акции
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 2
+   HTTP: 400, Retry: 0
+
+[SUCCESS] Cat 151 / Sub None — Тест V2: clash-of-clans.clans
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 152 / Sub 543 — Тест V2: clash-of-clans.services.Буст
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 152 / Sub 544 — Тест V2: clash-of-clans.services.Набор в клан
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 152 / Sub 546 — Тест V2: clash-of-clans.services.Другое
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 156 / Sub None — Тест V2: clash-of-clans.capital-gold
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 159 / Sub None — Тест V2: clash-of-clans.base-placement
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 154 / Sub None — Тест V2: clash-of-clans.other
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[FAIL] Cat 142 / Sub 476 — Тест V2: clash-royale.gems.80 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 142 / Sub 478 — Тест V2: clash-royale.gems.160 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 142 / Sub 479 — Тест V2: clash-royale.gems.240 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 142 / Sub 480 — Тест V2: clash-royale.gems.500 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 142 / Sub 486 — Тест V2: clash-royale.gems.1200 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 142 / Sub 473 — Тест V2: clash-royale.gems.1700 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 142 / Sub 481 — Тест V2: clash-royale.gems.2500 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 142 / Sub 482 — Тест V2: clash-royale.gems.3700 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 142 / Sub 477 — Тест V2: clash-royale.gems.6500 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 142 / Sub 474 — Тест V2: clash-royale.gems.9000 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 142 / Sub 483 — Тест V2: clash-royale.gems.10000 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 142 / Sub 484 — Тест V2: clash-royale.gems.14000 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 142 / Sub 485 — Тест V2: clash-royale.gems.28000 гемов
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 142 / Sub 475 — Тест V2: clash-royale.gems.Особая акция
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 142 / Sub 487 — Тест V2: clash-royale.gems.Другое количество
+   Msg: Максимальное количество лотов для выставления в варианте «Официально (рекомендуется)» составляет 1
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 143 / Sub None — Тест V2: clash-royale.accounts
+   Msg: Атрибут "Изменение имени" обязателен!
+   HTTP: 400, Retry: 0
+
+[FAIL] Cat 144 / Sub None — Тест V2: clash-royale.pass-royale
+   Msg: Максимальное количество лотов для выставления в варианте «С особой скидкой» составляет 1
+   HTTP: 400, Retry: 0
+
+[SUCCESS] Cat 145 / Sub 496 — Тест V2: clash-royale.donate.Pass Royale
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 145 / Sub 488 — Тест V2: clash-royale.donate.Наборы
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 145 / Sub 489 — Тест V2: clash-royale.donate.Акции
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 145 / Sub 490 — Тест V2: clash-royale.donate.Эволюции
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 145 / Sub 491 — Тест V2: clash-royale.donate.Карты джокера
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 145 / Sub 494 — Тест V2: clash-royale.donate.Свинья-копилка
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 145 / Sub 495 — Тест V2: clash-royale.donate.Чемпионские карты
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 145 / Sub 497 — Тест V2: clash-royale.donate.Другое
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[FAIL] Cat 146 / Sub 501 — Тест V2: clash-royale.boost.Буст кубков
+   Msg: Максимальное количество лотов для выставления в варианте «0-1000 (цена за 100 кубков)» составляет 1
+   HTTP: 400, Retry: 0
+
+[SUCCESS] Cat 146 / Sub 498 — Тест V2: clash-royale.boost.Буст уровней БП
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 146 / Sub 499 — Тест V2: clash-royale.boost.Буст лиги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 146 / Sub 500 — Тест V2: clash-royale.boost.Буст арены
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 146 / Sub 502 — Тест V2: clash-royale.boost.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 147 / Sub 503 — Тест V2: clash-royale.merge-tactics.Буст звёзд
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 147 / Sub 504 — Тест V2: clash-royale.merge-tactics.Буст лиг
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 147 / Sub 505 — Тест V2: clash-royale.merge-tactics.Услуги
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 147 / Sub 506 — Тест V2: clash-royale.merge-tactics.Прочее
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 148 / Sub None — Тест V2: clash-royale.clans
+   Msg: None
+   HTTP: 201, Retry: 0
+
+[SUCCESS] Cat 149 / Sub None — Тест V2: clash-royale.other
+   Msg: None
+   HTTP: 201, Retry: 0
+

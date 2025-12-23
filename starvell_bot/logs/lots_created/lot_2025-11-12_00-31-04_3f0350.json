@@ -1,0 +1,37 @@
+{
+  "timestamp": "2025-11-12_00-31-04",
+  "http_code": 400,
+  "message": "Атрибут \"Кубков\" обязателен!",
+  "payload": {
+    "type": "LOT",
+    "categoryId": 132,
+    "subCategoryId": null,
+    "price": "499",
+    "isActive": true,
+    "availability": 999999,
+    "goods": [],
+    "deliveryTime": {
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      },
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      }
+    },
+    "basicAttributes": [],
+    "numericAttributes": [],
+    "descriptions": {
+      "rus": {
+        "briefDescription": "41922419241",
+        "description": "fasffasfa"
+      }
+    },
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически."
+  },
+  "response": {
+    "success": false,
+    "message": "Атрибут \"Кубков\" обязателен!"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "timestamp": "2025-11-09_18-28-50",
+  "http_code": 400,
+  "message": "Нельзя создать предложения отличного типа, чем у категории",
+  "payload": {
+    "type": "LOT",
+    "categoryId": 36,
+    "subCategoryId": null,
+    "price": "499",
+    "isActive": true,
+    "availability": 999999,
+    "goods": [],
+    "deliveryTime": {
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      },
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      }
+    },
+    "basicAttributes": [
+      {
+        "id": "9bb14fd5-d62c-4bf0-9600-f7da93cc2961",
+        "optionId": "92347128-0eb9-4c43-9a86-2219fb295678"
+      }
+    ],
+    "numericAttributes": [],
+    "descriptions": {
+      "rus": {
+        "briefDescription": "ГЕймпасы",
+        "description": "афыфыа"
+      }
+    },
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически."
+  },
+  "response": {
+    "success": false,
+    "message": "Нельзя создать предложения отличного типа, чем у категории"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "timestamp": "2025-11-09_22-27-30",
+  "http_code": 0,
+  "message": "HTTPSConnectionPool(host='starvell.com', port=443): Max retries exceeded with url: /api/offers/create (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000027DD1F7CDA0>: Failed to establish a new connection: [Errno 11002] getaddrinfo failed'))",
+  "payload": {
+    "type": "LOT",
+    "categoryId": 128,
+    "subCategoryId": 450,
+    "price": "499",
+    "isActive": true,
+    "availability": 999999,
+    "goods": [],
+    "deliveryTime": {
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      },
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      }
+    },
+    "basicAttributes": [
+      {
+        "id": "5c1cd16d-7b3e-470a-b589-7129cd627f6a",
+        "optionId": "1a987982-fc8f-4954-bf02-2fb94568f27d"
+      },
+      {
+        "id": "af2c3751-7fb3-4d82-8b05-ef0bb5350d1f",
+        "optionId": "c3d52dc5-4f57-4405-b8e5-8bbf8dfb98d3"
+      }
+    ],
+    "numericAttributes": [],
+    "descriptions": {
+      "rus": {
+        "briefDescription": "12312",
+        "description": "1231231"
+      }
+    },
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически."
+  },
+  "response": null
+}

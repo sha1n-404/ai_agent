@@ -1,0 +1,42 @@
+{
+  "timestamp": "2025-11-09_18-16-17",
+  "http_code": 400,
+  "message": "Текст содержит запрещённые слова",
+  "payload": {
+    "type": "LOT",
+    "categoryId": 132,
+    "subCategoryId": null,
+    "price": "499",
+    "isActive": true,
+    "availability": 999999,
+    "goods": [
+      {
+        "login": "login",
+        "password": "password"
+      }
+    ],
+    "deliveryTime": {
+      "from": {
+        "unit": "MINUTES",
+        "value": 1
+      },
+      "to": {
+        "unit": "MINUTES",
+        "value": 5
+      }
+    },
+    "basicAttributes": [],
+    "numericAttributes": [],
+    "descriptions": {
+      "rus": {
+        "briefDescription": "sell account",
+        "description": "polnoe"
+      }
+    },
+    "postPaymentMessage": "Спасибо за покупку! После оплаты получите товар автоматически."
+  },
+  "response": {
+    "success": false,
+    "message": "Текст содержит запрещённые слова"
+  }
+}

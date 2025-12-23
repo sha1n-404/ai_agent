@@ -1,0 +1,11 @@
+{
+  "Main": {
+    "AutoResponse": false,
+    "AutoDelivery": false,
+    "AutoRaise": false,
+    "AutoRestore": false
+  },
+  "Other": {
+    "language": "ru"
+  }
+}

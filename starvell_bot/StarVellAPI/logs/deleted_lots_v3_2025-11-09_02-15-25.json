@@ -1,0 +1,6493 @@
+{
+  "timestamp": "2025-11-09_02-15-25",
+  "user_page": "https://starvell.com/users/100920",
+  "total": 1081,
+  "deleted": [
+    {
+      "id": 80995,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80995/delete"
+    },
+    {
+      "id": 80996,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80996/delete"
+    },
+    {
+      "id": 80992,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80992/delete"
+    },
+    {
+      "id": 80994,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80994/delete"
+    },
+    {
+      "id": 80993,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80993/delete"
+    },
+    {
+      "id": 81409,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81409/delete"
+    },
+    {
+      "id": 81789,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81789/delete"
+    },
+    {
+      "id": 81787,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81787/delete"
+    },
+    {
+      "id": 81786,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81786/delete"
+    },
+    {
+      "id": 81785,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81785/delete"
+    },
+    {
+      "id": 81406,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81406/delete"
+    },
+    {
+      "id": 81410,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81410/delete"
+    },
+    {
+      "id": 81408,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81408/delete"
+    },
+    {
+      "id": 81407,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81407/delete"
+    },
+    {
+      "id": 81788,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81788/delete"
+    },
+    {
+      "id": 81000,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81000/delete"
+    },
+    {
+      "id": 80999,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80999/delete"
+    },
+    {
+      "id": 80998,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80998/delete"
+    },
+    {
+      "id": 80997,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80997/delete"
+    },
+    {
+      "id": 81411,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81411/delete"
+    },
+    {
+      "id": 81412,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81412/delete"
+    },
+    {
+      "id": 81790,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81790/delete"
+    },
+    {
+      "id": 81414,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81414/delete"
+    },
+    {
+      "id": 81791,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81791/delete"
+    },
+    {
+      "id": 81413,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81413/delete"
+    },
+    {
+      "id": 81793,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81793/delete"
+    },
+    {
+      "id": 81792,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81792/delete"
+    },
+    {
+      "id": 81001,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81001/delete"
+    },
+    {
+      "id": 81004,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81004/delete"
+    },
+    {
+      "id": 81003,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81003/delete"
+    },
+    {
+      "id": 81005,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81005/delete"
+    },
+    {
+      "id": 81002,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81002/delete"
+    },
+    {
+      "id": 81794,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81794/delete"
+    },
+    {
+      "id": 81795,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81795/delete"
+    },
+    {
+      "id": 81796,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81796/delete"
+    },
+    {
+      "id": 81416,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81416/delete"
+    },
+    {
+      "id": 81418,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81418/delete"
+    },
+    {
+      "id": 81419,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81419/delete"
+    },
+    {
+      "id": 81417,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81417/delete"
+    },
+    {
+      "id": 81415,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81415/delete"
+    },
+    {
+      "id": 81798,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81798/delete"
+    },
+    {
+      "id": 81797,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81797/delete"
+    },
+    {
+      "id": 81009,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81009/delete"
+    },
+    {
+      "id": 81008,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81008/delete"
+    },
+    {
+      "id": 81010,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81010/delete"
+    },
+    {
+      "id": 81006,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81006/delete"
+    },
+    {
+      "id": 81007,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81007/delete"
+    },
+    {
+      "id": 81803,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81803/delete"
+    },
+    {
+      "id": 81800,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81800/delete"
+    },
+    {
+      "id": 81422,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81422/delete"
+    },
+    {
+      "id": 81799,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81799/delete"
+    },
+    {
+      "id": 81424,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81424/delete"
+    },
+    {
+      "id": 81801,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81801/delete"
+    },
+    {
+      "id": 81423,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81423/delete"
+    },
+    {
+      "id": 81420,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81420/delete"
+    },
+    {
+      "id": 81802,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81802/delete"
+    },
+    {
+      "id": 81421,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81421/delete"
+    },
+    {
+      "id": 81015,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81015/delete"
+    },
+    {
+      "id": 81011,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81011/delete"
+    },
+    {
+      "id": 81013,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81013/delete"
+    },
+    {
+      "id": 81012,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81012/delete"
+    },
+    {
+      "id": 81014,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81014/delete"
+    },
+    {
+      "id": 81804,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81804/delete"
+    },
+    {
+      "id": 81807,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81807/delete"
+    },
+    {
+      "id": 81808,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81808/delete"
+    },
+    {
+      "id": 81428,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81428/delete"
+    },
+    {
+      "id": 81429,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81429/delete"
+    },
+    {
+      "id": 81806,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81806/delete"
+    },
+    {
+      "id": 81426,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81426/delete"
+    },
+    {
+      "id": 81425,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81425/delete"
+    },
+    {
+      "id": 81805,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81805/delete"
+    },
+    {
+      "id": 81427,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81427/delete"
+    },
+    {
+      "id": 81016,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81016/delete"
+    },
+    {
+      "id": 81019,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81019/delete"
+    },
+    {
+      "id": 81020,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81020/delete"
+    },
+    {
+      "id": 81017,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81017/delete"
+    },
+    {
+      "id": 81018,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81018/delete"
+    },
+    {
+      "id": 81432,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81432/delete"
+    },
+    {
+      "id": 81433,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81433/delete"
+    },
+    {
+      "id": 81431,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81431/delete"
+    },
+    {
+      "id": 81812,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81812/delete"
+    },
+    {
+      "id": 81434,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81434/delete"
+    },
+    {
+      "id": 81809,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81809/delete"
+    },
+    {
+      "id": 81810,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81810/delete"
+    },
+    {
+      "id": 81430,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81430/delete"
+    },
+    {
+      "id": 81811,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81811/delete"
+    },
+    {
+      "id": 81813,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81813/delete"
+    },
+    {
+      "id": 81021,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81021/delete"
+    },
+    {
+      "id": 81023,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81023/delete"
+    },
+    {
+      "id": 81022,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81022/delete"
+    },
+    {
+      "id": 81024,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81024/delete"
+    },
+    {
+      "id": 81025,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81025/delete"
+    },
+    {
+      "id": 81815,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81815/delete"
+    },
+    {
+      "id": 81816,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81816/delete"
+    },
+    {
+      "id": 81817,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81817/delete"
+    },
+    {
+      "id": 81818,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81818/delete"
+    },
+    {
+      "id": 81438,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81438/delete"
+    },
+    {
+      "id": 81436,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81436/delete"
+    },
+    {
+      "id": 81814,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81814/delete"
+    },
+    {
+      "id": 81437,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81437/delete"
+    },
+    {
+      "id": 81439,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81439/delete"
+    },
+    {
+      "id": 81435,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81435/delete"
+    },
+    {
+      "id": 81028,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81028/delete"
+    },
+    {
+      "id": 81031,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81031/delete"
+    },
+    {
+      "id": 81027,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81027/delete"
+    },
+    {
+      "id": 81030,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81030/delete"
+    },
+    {
+      "id": 81026,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81026/delete"
+    },
+    {
+      "id": 81029,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81029/delete"
+    },
+    {
+      "id": 81824,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81824/delete"
+    },
+    {
+      "id": 81445,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81445/delete"
+    },
+    {
+      "id": 81441,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81441/delete"
+    },
+    {
+      "id": 81821,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81821/delete"
+    },
+    {
+      "id": 81820,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81820/delete"
+    },
+    {
+      "id": 81440,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81440/delete"
+    },
+    {
+      "id": 81444,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81444/delete"
+    },
+    {
+      "id": 81443,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81443/delete"
+    },
+    {
+      "id": 81442,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81442/delete"
+    },
+    {
+      "id": 81819,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81819/delete"
+    },
+    {
+      "id": 81823,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81823/delete"
+    },
+    {
+      "id": 81822,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81822/delete"
+    },
+    {
+      "id": 81035,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81035/delete"
+    },
+    {
+      "id": 81034,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81034/delete"
+    },
+    {
+      "id": 81032,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81032/delete"
+    },
+    {
+      "id": 81033,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81033/delete"
+    },
+    {
+      "id": 81036,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81036/delete"
+    },
+    {
+      "id": 81449,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81449/delete"
+    },
+    {
+      "id": 81446,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81446/delete"
+    },
+    {
+      "id": 81447,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81447/delete"
+    },
+    {
+      "id": 81828,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81828/delete"
+    },
+    {
+      "id": 81829,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81829/delete"
+    },
+    {
+      "id": 81825,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81825/delete"
+    },
+    {
+      "id": 81826,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81826/delete"
+    },
+    {
+      "id": 81448,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81448/delete"
+    },
+    {
+      "id": 81450,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81450/delete"
+    },
+    {
+      "id": 81827,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81827/delete"
+    },
+    {
+      "id": 81039,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81039/delete"
+    },
+    {
+      "id": 81037,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81037/delete"
+    },
+    {
+      "id": 81038,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81038/delete"
+    },
+    {
+      "id": 81040,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81040/delete"
+    },
+    {
+      "id": 81451,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81451/delete"
+    },
+    {
+      "id": 81833,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81833/delete"
+    },
+    {
+      "id": 81831,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81831/delete"
+    },
+    {
+      "id": 81832,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81832/delete"
+    },
+    {
+      "id": 81453,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81453/delete"
+    },
+    {
+      "id": 81830,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81830/delete"
+    },
+    {
+      "id": 81452,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81452/delete"
+    },
+    {
+      "id": 81454,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81454/delete"
+    },
+    {
+      "id": 81042,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81042/delete"
+    },
+    {
+      "id": 81045,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81045/delete"
+    },
+    {
+      "id": 81044,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81044/delete"
+    },
+    {
+      "id": 81043,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81043/delete"
+    },
+    {
+      "id": 81041,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81041/delete"
+    },
+    {
+      "id": 81456,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81456/delete"
+    },
+    {
+      "id": 81457,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81457/delete"
+    },
+    {
+      "id": 81837,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81837/delete"
+    },
+    {
+      "id": 81834,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81834/delete"
+    },
+    {
+      "id": 81838,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81838/delete"
+    },
+    {
+      "id": 81455,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81455/delete"
+    },
+    {
+      "id": 81836,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81836/delete"
+    },
+    {
+      "id": 81835,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81835/delete"
+    },
+    {
+      "id": 81459,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81459/delete"
+    },
+    {
+      "id": 81458,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81458/delete"
+    },
+    {
+      "id": 81048,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81048/delete"
+    },
+    {
+      "id": 81050,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81050/delete"
+    },
+    {
+      "id": 81051,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81051/delete"
+    },
+    {
+      "id": 81047,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81047/delete"
+    },
+    {
+      "id": 81049,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81049/delete"
+    },
+    {
+      "id": 81046,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81046/delete"
+    },
+    {
+      "id": 81460,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81460/delete"
+    },
+    {
+      "id": 81462,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81462/delete"
+    },
+    {
+      "id": 81840,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81840/delete"
+    },
+    {
+      "id": 81463,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81463/delete"
+    },
+    {
+      "id": 81465,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81465/delete"
+    },
+    {
+      "id": 81841,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81841/delete"
+    },
+    {
+      "id": 81842,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81842/delete"
+    },
+    {
+      "id": 81464,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81464/delete"
+    },
+    {
+      "id": 81843,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81843/delete"
+    },
+    {
+      "id": 81839,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81839/delete"
+    },
+    {
+      "id": 81844,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81844/delete"
+    },
+    {
+      "id": 81461,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81461/delete"
+    },
+    {
+      "id": 81052,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81052/delete"
+    },
+    {
+      "id": 81055,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81055/delete"
+    },
+    {
+      "id": 81057,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81057/delete"
+    },
+    {
+      "id": 81058,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81058/delete"
+    },
+    {
+      "id": 81056,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81056/delete"
+    },
+    {
+      "id": 81053,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81053/delete"
+    },
+    {
+      "id": 81054,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81054/delete"
+    },
+    {
+      "id": 81851,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81851/delete"
+    },
+    {
+      "id": 81850,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81850/delete"
+    },
+    {
+      "id": 81847,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81847/delete"
+    },
+    {
+      "id": 81467,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81467/delete"
+    },
+    {
+      "id": 81466,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81466/delete"
+    },
+    {
+      "id": 81468,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81468/delete"
+    },
+    {
+      "id": 81469,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81469/delete"
+    },
+    {
+      "id": 81472,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81472/delete"
+    },
+    {
+      "id": 81848,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81848/delete"
+    },
+    {
+      "id": 81471,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81471/delete"
+    },
+    {
+      "id": 81846,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81846/delete"
+    },
+    {
+      "id": 81849,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81849/delete"
+    },
+    {
+      "id": 81845,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81845/delete"
+    },
+    {
+      "id": 81470,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81470/delete"
+    },
+    {
+      "id": 81060,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81060/delete"
+    },
+    {
+      "id": 81061,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81061/delete"
+    },
+    {
+      "id": 81062,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81062/delete"
+    },
+    {
+      "id": 81059,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81059/delete"
+    },
+    {
+      "id": 81474,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81474/delete"
+    },
+    {
+      "id": 81476,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81476/delete"
+    },
+    {
+      "id": 81855,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81855/delete"
+    },
+    {
+      "id": 81473,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81473/delete"
+    },
+    {
+      "id": 81854,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81854/delete"
+    },
+    {
+      "id": 81852,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81852/delete"
+    },
+    {
+      "id": 81853,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81853/delete"
+    },
+    {
+      "id": 81475,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81475/delete"
+    },
+    {
+      "id": 81067,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81067/delete"
+    },
+    {
+      "id": 81065,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81065/delete"
+    },
+    {
+      "id": 81066,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81066/delete"
+    },
+    {
+      "id": 81064,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81064/delete"
+    },
+    {
+      "id": 81063,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81063/delete"
+    },
+    {
+      "id": 81858,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81858/delete"
+    },
+    {
+      "id": 81859,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81859/delete"
+    },
+    {
+      "id": 81856,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81856/delete"
+    },
+    {
+      "id": 81479,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81479/delete"
+    },
+    {
+      "id": 81857,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81857/delete"
+    },
+    {
+      "id": 81480,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81480/delete"
+    },
+    {
+      "id": 81860,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81860/delete"
+    },
+    {
+      "id": 81478,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81478/delete"
+    },
+    {
+      "id": 81477,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81477/delete"
+    },
+    {
+      "id": 81481,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81481/delete"
+    },
+    {
+      "id": 81070,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81070/delete"
+    },
+    {
+      "id": 81071,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81071/delete"
+    },
+    {
+      "id": 81069,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81069/delete"
+    },
+    {
+      "id": 81068,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81068/delete"
+    },
+    {
+      "id": 81862,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81862/delete"
+    },
+    {
+      "id": 81484,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81484/delete"
+    },
+    {
+      "id": 81485,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81485/delete"
+    },
+    {
+      "id": 81864,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81864/delete"
+    },
+    {
+      "id": 81483,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81483/delete"
+    },
+    {
+      "id": 81482,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81482/delete"
+    },
+    {
+      "id": 81863,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81863/delete"
+    },
+    {
+      "id": 81861,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81861/delete"
+    },
+    {
+      "id": 81073,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81073/delete"
+    },
+    {
+      "id": 81072,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81072/delete"
+    },
+    {
+      "id": 81075,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81075/delete"
+    },
+    {
+      "id": 81074,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81074/delete"
+    },
+    {
+      "id": 81076,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81076/delete"
+    },
+    {
+      "id": 81869,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81869/delete"
+    },
+    {
+      "id": 81486,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81486/delete"
+    },
+    {
+      "id": 81487,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81487/delete"
+    },
+    {
+      "id": 81867,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81867/delete"
+    },
+    {
+      "id": 81865,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81865/delete"
+    },
+    {
+      "id": 81488,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81488/delete"
+    },
+    {
+      "id": 81866,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81866/delete"
+    },
+    {
+      "id": 81489,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81489/delete"
+    },
+    {
+      "id": 81490,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81490/delete"
+    },
+    {
+      "id": 81868,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81868/delete"
+    },
+    {
+      "id": 81078,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81078/delete"
+    },
+    {
+      "id": 81081,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81081/delete"
+    },
+    {
+      "id": 81077,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81077/delete"
+    },
+    {
+      "id": 81079,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81079/delete"
+    },
+    {
+      "id": 81080,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81080/delete"
+    },
+    {
+      "id": 81494,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81494/delete"
+    },
+    {
+      "id": 81492,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81492/delete"
+    },
+    {
+      "id": 81873,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81873/delete"
+    },
+    {
+      "id": 81493,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81493/delete"
+    },
+    {
+      "id": 81495,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81495/delete"
+    },
+    {
+      "id": 81870,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81870/delete"
+    },
+    {
+      "id": 81871,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81871/delete"
+    },
+    {
+      "id": 81872,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81872/delete"
+    },
+    {
+      "id": 81874,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81874/delete"
+    },
+    {
+      "id": 81491,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81491/delete"
+    },
+    {
+      "id": 81085,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81085/delete"
+    },
+    {
+      "id": 81082,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81082/delete"
+    },
+    {
+      "id": 81087,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81087/delete"
+    },
+    {
+      "id": 81084,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81084/delete"
+    },
+    {
+      "id": 81086,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81086/delete"
+    },
+    {
+      "id": 81083,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81083/delete"
+    },
+    {
+      "id": 81499,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81499/delete"
+    },
+    {
+      "id": 81877,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81877/delete"
+    },
+    {
+      "id": 81875,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81875/delete"
+    },
+    {
+      "id": 81880,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81880/delete"
+    },
+    {
+      "id": 81878,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81878/delete"
+    },
+    {
+      "id": 81876,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81876/delete"
+    },
+    {
+      "id": 81879,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81879/delete"
+    },
+    {
+      "id": 81496,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81496/delete"
+    },
+    {
+      "id": 81501,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81501/delete"
+    },
+    {
+      "id": 81500,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81500/delete"
+    },
+    {
+      "id": 81497,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81497/delete"
+    },
+    {
+      "id": 81498,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81498/delete"
+    },
+    {
+      "id": 81090,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81090/delete"
+    },
+    {
+      "id": 81088,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81088/delete"
+    },
+    {
+      "id": 81092,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81092/delete"
+    },
+    {
+      "id": 81091,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81091/delete"
+    },
+    {
+      "id": 81089,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81089/delete"
+    },
+    {
+      "id": 81506,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81506/delete"
+    },
+    {
+      "id": 81881,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81881/delete"
+    },
+    {
+      "id": 81882,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81882/delete"
+    },
+    {
+      "id": 81503,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81503/delete"
+    },
+    {
+      "id": 81504,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81504/delete"
+    },
+    {
+      "id": 81885,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81885/delete"
+    },
+    {
+      "id": 81505,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81505/delete"
+    },
+    {
+      "id": 81502,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81502/delete"
+    },
+    {
+      "id": 81884,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81884/delete"
+    },
+    {
+      "id": 81883,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81883/delete"
+    },
+    {
+      "id": 81093,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81093/delete"
+    },
+    {
+      "id": 81098,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81098/delete"
+    },
+    {
+      "id": 81094,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81094/delete"
+    },
+    {
+      "id": 81096,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81096/delete"
+    },
+    {
+      "id": 81097,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81097/delete"
+    },
+    {
+      "id": 81095,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81095/delete"
+    },
+    {
+      "id": 81511,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81511/delete"
+    },
+    {
+      "id": 81888,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81888/delete"
+    },
+    {
+      "id": 81509,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81509/delete"
+    },
+    {
+      "id": 81887,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81887/delete"
+    },
+    {
+      "id": 81889,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81889/delete"
+    },
+    {
+      "id": 81891,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81891/delete"
+    },
+    {
+      "id": 81510,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81510/delete"
+    },
+    {
+      "id": 81508,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81508/delete"
+    },
+    {
+      "id": 81512,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81512/delete"
+    },
+    {
+      "id": 81507,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81507/delete"
+    },
+    {
+      "id": 81890,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81890/delete"
+    },
+    {
+      "id": 81886,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81886/delete"
+    },
+    {
+      "id": 81102,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81102/delete"
+    },
+    {
+      "id": 81101,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81101/delete"
+    },
+    {
+      "id": 81100,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81100/delete"
+    },
+    {
+      "id": 81099,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81099/delete"
+    },
+    {
+      "id": 81895,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81895/delete"
+    },
+    {
+      "id": 81513,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81513/delete"
+    },
+    {
+      "id": 81894,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81894/delete"
+    },
+    {
+      "id": 81515,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81515/delete"
+    },
+    {
+      "id": 81892,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81892/delete"
+    },
+    {
+      "id": 81516,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81516/delete"
+    },
+    {
+      "id": 81514,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81514/delete"
+    },
+    {
+      "id": 81893,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81893/delete"
+    },
+    {
+      "id": 81106,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81106/delete"
+    },
+    {
+      "id": 81108,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81108/delete"
+    },
+    {
+      "id": 81103,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81103/delete"
+    },
+    {
+      "id": 81104,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81104/delete"
+    },
+    {
+      "id": 81107,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81107/delete"
+    },
+    {
+      "id": 81105,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81105/delete"
+    },
+    {
+      "id": 81898,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81898/delete"
+    },
+    {
+      "id": 81897,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81897/delete"
+    },
+    {
+      "id": 81900,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81900/delete"
+    },
+    {
+      "id": 81901,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81901/delete"
+    },
+    {
+      "id": 81520,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81520/delete"
+    },
+    {
+      "id": 81519,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81519/delete"
+    },
+    {
+      "id": 81521,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81521/delete"
+    },
+    {
+      "id": 81522,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81522/delete"
+    },
+    {
+      "id": 81517,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81517/delete"
+    },
+    {
+      "id": 81896,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81896/delete"
+    },
+    {
+      "id": 81899,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81899/delete"
+    },
+    {
+      "id": 81518,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81518/delete"
+    },
+    {
+      "id": 81110,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81110/delete"
+    },
+    {
+      "id": 81113,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81113/delete"
+    },
+    {
+      "id": 81109,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81109/delete"
+    },
+    {
+      "id": 81111,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81111/delete"
+    },
+    {
+      "id": 81112,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81112/delete"
+    },
+    {
+      "id": 81524,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81524/delete"
+    },
+    {
+      "id": 81526,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81526/delete"
+    },
+    {
+      "id": 81906,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81906/delete"
+    },
+    {
+      "id": 81902,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81902/delete"
+    },
+    {
+      "id": 81903,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81903/delete"
+    },
+    {
+      "id": 81904,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81904/delete"
+    },
+    {
+      "id": 81905,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81905/delete"
+    },
+    {
+      "id": 81525,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81525/delete"
+    },
+    {
+      "id": 81523,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81523/delete"
+    },
+    {
+      "id": 81527,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81527/delete"
+    },
+    {
+      "id": 81115,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81115/delete"
+    },
+    {
+      "id": 81117,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81117/delete"
+    },
+    {
+      "id": 81116,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81116/delete"
+    },
+    {
+      "id": 81114,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81114/delete"
+    },
+    {
+      "id": 81908,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81908/delete"
+    },
+    {
+      "id": 81530,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81530/delete"
+    },
+    {
+      "id": 81529,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81529/delete"
+    },
+    {
+      "id": 81907,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81907/delete"
+    },
+    {
+      "id": 81910,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81910/delete"
+    },
+    {
+      "id": 81531,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81531/delete"
+    },
+    {
+      "id": 81528,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81528/delete"
+    },
+    {
+      "id": 81909,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81909/delete"
+    },
+    {
+      "id": 81123,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81123/delete"
+    },
+    {
+      "id": 81120,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81120/delete"
+    },
+    {
+      "id": 81118,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81118/delete"
+    },
+    {
+      "id": 81121,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81121/delete"
+    },
+    {
+      "id": 81119,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81119/delete"
+    },
+    {
+      "id": 81122,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81122/delete"
+    },
+    {
+      "id": 81914,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81914/delete"
+    },
+    {
+      "id": 81535,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81535/delete"
+    },
+    {
+      "id": 81537,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81537/delete"
+    },
+    {
+      "id": 81532,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81532/delete"
+    },
+    {
+      "id": 81912,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81912/delete"
+    },
+    {
+      "id": 81913,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81913/delete"
+    },
+    {
+      "id": 81915,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81915/delete"
+    },
+    {
+      "id": 81533,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81533/delete"
+    },
+    {
+      "id": 81536,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81536/delete"
+    },
+    {
+      "id": 81911,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81911/delete"
+    },
+    {
+      "id": 81534,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81534/delete"
+    },
+    {
+      "id": 81916,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81916/delete"
+    },
+    {
+      "id": 81126,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81126/delete"
+    },
+    {
+      "id": 81124,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81124/delete"
+    },
+    {
+      "id": 81128,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81128/delete"
+    },
+    {
+      "id": 81127,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81127/delete"
+    },
+    {
+      "id": 81125,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81125/delete"
+    },
+    {
+      "id": 81917,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81917/delete"
+    },
+    {
+      "id": 81542,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81542/delete"
+    },
+    {
+      "id": 81538,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81538/delete"
+    },
+    {
+      "id": 81918,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81918/delete"
+    },
+    {
+      "id": 81539,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81539/delete"
+    },
+    {
+      "id": 81920,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81920/delete"
+    },
+    {
+      "id": 81919,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81919/delete"
+    },
+    {
+      "id": 81921,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81921/delete"
+    },
+    {
+      "id": 81540,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81540/delete"
+    },
+    {
+      "id": 81541,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81541/delete"
+    },
+    {
+      "id": 81129,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81129/delete"
+    },
+    {
+      "id": 81131,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81131/delete"
+    },
+    {
+      "id": 81130,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81130/delete"
+    },
+    {
+      "id": 81132,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81132/delete"
+    },
+    {
+      "id": 81543,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81543/delete"
+    },
+    {
+      "id": 81544,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81544/delete"
+    },
+    {
+      "id": 81546,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81546/delete"
+    },
+    {
+      "id": 81922,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81922/delete"
+    },
+    {
+      "id": 81923,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81923/delete"
+    },
+    {
+      "id": 81925,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81925/delete"
+    },
+    {
+      "id": 81924,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81924/delete"
+    },
+    {
+      "id": 81545,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81545/delete"
+    },
+    {
+      "id": 81135,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81135/delete"
+    },
+    {
+      "id": 81133,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81133/delete"
+    },
+    {
+      "id": 81138,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81138/delete"
+    },
+    {
+      "id": 81139,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81139/delete"
+    },
+    {
+      "id": 81136,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81136/delete"
+    },
+    {
+      "id": 81137,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81137/delete"
+    },
+    {
+      "id": 81134,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81134/delete"
+    },
+    {
+      "id": 81927,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81927/delete"
+    },
+    {
+      "id": 81547,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81547/delete"
+    },
+    {
+      "id": 81929,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81929/delete"
+    },
+    {
+      "id": 81548,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81548/delete"
+    },
+    {
+      "id": 81553,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81553/delete"
+    },
+    {
+      "id": 81932,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81932/delete"
+    },
+    {
+      "id": 81550,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81550/delete"
+    },
+    {
+      "id": 81930,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81930/delete"
+    },
+    {
+      "id": 81551,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81551/delete"
+    },
+    {
+      "id": 81549,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81549/delete"
+    },
+    {
+      "id": 81926,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81926/delete"
+    },
+    {
+      "id": 81928,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81928/delete"
+    },
+    {
+      "id": 81552,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81552/delete"
+    },
+    {
+      "id": 81931,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81931/delete"
+    },
+    {
+      "id": 81145,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81145/delete"
+    },
+    {
+      "id": 81144,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81144/delete"
+    },
+    {
+      "id": 81142,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81142/delete"
+    },
+    {
+      "id": 81140,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81140/delete"
+    },
+    {
+      "id": 81141,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81141/delete"
+    },
+    {
+      "id": 81143,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81143/delete"
+    },
+    {
+      "id": 81559,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81559/delete"
+    },
+    {
+      "id": 81557,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81557/delete"
+    },
+    {
+      "id": 81938,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81938/delete"
+    },
+    {
+      "id": 81933,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81933/delete"
+    },
+    {
+      "id": 81934,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81934/delete"
+    },
+    {
+      "id": 81555,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81555/delete"
+    },
+    {
+      "id": 81556,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81556/delete"
+    },
+    {
+      "id": 81936,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81936/delete"
+    },
+    {
+      "id": 81554,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81554/delete"
+    },
+    {
+      "id": 81558,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81558/delete"
+    },
+    {
+      "id": 81935,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81935/delete"
+    },
+    {
+      "id": 81937,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81937/delete"
+    },
+    {
+      "id": 81146,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81146/delete"
+    },
+    {
+      "id": 81148,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81148/delete"
+    },
+    {
+      "id": 81147,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81147/delete"
+    },
+    {
+      "id": 81149,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81149/delete"
+    },
+    {
+      "id": 81941,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81941/delete"
+    },
+    {
+      "id": 81561,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81561/delete"
+    },
+    {
+      "id": 81940,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81940/delete"
+    },
+    {
+      "id": 81942,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81942/delete"
+    },
+    {
+      "id": 81562,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81562/delete"
+    },
+    {
+      "id": 81560,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81560/delete"
+    },
+    {
+      "id": 81563,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81563/delete"
+    },
+    {
+      "id": 81939,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81939/delete"
+    },
+    {
+      "id": 81151,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81151/delete"
+    },
+    {
+      "id": 81153,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81153/delete"
+    },
+    {
+      "id": 81152,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81152/delete"
+    },
+    {
+      "id": 81150,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81150/delete"
+    },
+    {
+      "id": 81566,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81566/delete"
+    },
+    {
+      "id": 81945,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81945/delete"
+    },
+    {
+      "id": 81944,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81944/delete"
+    },
+    {
+      "id": 81946,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81946/delete"
+    },
+    {
+      "id": 81567,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81567/delete"
+    },
+    {
+      "id": 81565,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81565/delete"
+    },
+    {
+      "id": 81943,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81943/delete"
+    },
+    {
+      "id": 81564,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81564/delete"
+    },
+    {
+      "id": 81156,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81156/delete"
+    },
+    {
+      "id": 81154,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81154/delete"
+    },
+    {
+      "id": 81157,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81157/delete"
+    },
+    {
+      "id": 81158,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81158/delete"
+    },
+    {
+      "id": 81155,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81155/delete"
+    },
+    {
+      "id": 81569,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81569/delete"
+    },
+    {
+      "id": 81571,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81571/delete"
+    },
+    {
+      "id": 81572,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81572/delete"
+    },
+    {
+      "id": 81950,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81950/delete"
+    },
+    {
+      "id": 81568,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81568/delete"
+    },
+    {
+      "id": 81949,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81949/delete"
+    },
+    {
+      "id": 81951,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81951/delete"
+    },
+    {
+      "id": 81947,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81947/delete"
+    },
+    {
+      "id": 81570,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81570/delete"
+    },
+    {
+      "id": 81948,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81948/delete"
+    },
+    {
+      "id": 81161,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81161/delete"
+    },
+    {
+      "id": 81163,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81163/delete"
+    },
+    {
+      "id": 81160,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81160/delete"
+    },
+    {
+      "id": 81162,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81162/delete"
+    },
+    {
+      "id": 81159,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81159/delete"
+    },
+    {
+      "id": 81954,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81954/delete"
+    },
+    {
+      "id": 81956,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81956/delete"
+    },
+    {
+      "id": 81573,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81573/delete"
+    },
+    {
+      "id": 81577,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81577/delete"
+    },
+    {
+      "id": 81955,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81955/delete"
+    },
+    {
+      "id": 81952,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81952/delete"
+    },
+    {
+      "id": 81953,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81953/delete"
+    },
+    {
+      "id": 81575,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81575/delete"
+    },
+    {
+      "id": 81574,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81574/delete"
+    },
+    {
+      "id": 81576,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81576/delete"
+    },
+    {
+      "id": 81164,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81164/delete"
+    },
+    {
+      "id": 81168,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81168/delete"
+    },
+    {
+      "id": 81166,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81166/delete"
+    },
+    {
+      "id": 81165,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81165/delete"
+    },
+    {
+      "id": 81167,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81167/delete"
+    },
+    {
+      "id": 81960,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81960/delete"
+    },
+    {
+      "id": 81579,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81579/delete"
+    },
+    {
+      "id": 81961,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81961/delete"
+    },
+    {
+      "id": 81959,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81959/delete"
+    },
+    {
+      "id": 81582,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81582/delete"
+    },
+    {
+      "id": 81957,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81957/delete"
+    },
+    {
+      "id": 81578,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81578/delete"
+    },
+    {
+      "id": 81580,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81580/delete"
+    },
+    {
+      "id": 81581,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81581/delete"
+    },
+    {
+      "id": 81958,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81958/delete"
+    },
+    {
+      "id": 81338,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81338/delete"
+    },
+    {
+      "id": 81339,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81339/delete"
+    },
+    {
+      "id": 81341,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81341/delete"
+    },
+    {
+      "id": 81340,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81340/delete"
+    },
+    {
+      "id": 82098,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82098/delete"
+    },
+    {
+      "id": 82099,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82099/delete"
+    },
+    {
+      "id": 81723,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81723/delete"
+    },
+    {
+      "id": 82096,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82096/delete"
+    },
+    {
+      "id": 81722,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81722/delete"
+    },
+    {
+      "id": 81721,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81721/delete"
+    },
+    {
+      "id": 81724,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81724/delete"
+    },
+    {
+      "id": 82097,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82097/delete"
+    },
+    {
+      "id": 81174,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81174/delete"
+    },
+    {
+      "id": 81170,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81170/delete"
+    },
+    {
+      "id": 81176,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81176/delete"
+    },
+    {
+      "id": 81173,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81173/delete"
+    },
+    {
+      "id": 81175,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81175/delete"
+    },
+    {
+      "id": 81172,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81172/delete"
+    },
+    {
+      "id": 81169,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81169/delete"
+    },
+    {
+      "id": 81171,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81171/delete"
+    },
+    {
+      "id": 81967,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81967/delete"
+    },
+    {
+      "id": 81969,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81969/delete"
+    },
+    {
+      "id": 81962,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81962/delete"
+    },
+    {
+      "id": 81590,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81590/delete"
+    },
+    {
+      "id": 81584,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81584/delete"
+    },
+    {
+      "id": 81964,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81964/delete"
+    },
+    {
+      "id": 81585,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81585/delete"
+    },
+    {
+      "id": 81588,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81588/delete"
+    },
+    {
+      "id": 81586,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81586/delete"
+    },
+    {
+      "id": 81583,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81583/delete"
+    },
+    {
+      "id": 81968,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81968/delete"
+    },
+    {
+      "id": 81965,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81965/delete"
+    },
+    {
+      "id": 81966,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81966/delete"
+    },
+    {
+      "id": 81587,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81587/delete"
+    },
+    {
+      "id": 81589,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81589/delete"
+    },
+    {
+      "id": 81963,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81963/delete"
+    },
+    {
+      "id": 81178,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81178/delete"
+    },
+    {
+      "id": 81180,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81180/delete"
+    },
+    {
+      "id": 81181,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81181/delete"
+    },
+    {
+      "id": 81177,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81177/delete"
+    },
+    {
+      "id": 81179,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81179/delete"
+    },
+    {
+      "id": 81593,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81593/delete"
+    },
+    {
+      "id": 81591,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81591/delete"
+    },
+    {
+      "id": 81592,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81592/delete"
+    },
+    {
+      "id": 81972,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81972/delete"
+    },
+    {
+      "id": 81971,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81971/delete"
+    },
+    {
+      "id": 81973,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81973/delete"
+    },
+    {
+      "id": 81595,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81595/delete"
+    },
+    {
+      "id": 81974,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81974/delete"
+    },
+    {
+      "id": 81594,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81594/delete"
+    },
+    {
+      "id": 81970,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81970/delete"
+    },
+    {
+      "id": 81324,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81324/delete"
+    },
+    {
+      "id": 81192,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81192/delete"
+    },
+    {
+      "id": 81193,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81193/delete"
+    },
+    {
+      "id": 81189,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81189/delete"
+    },
+    {
+      "id": 81190,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81190/delete"
+    },
+    {
+      "id": 81191,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81191/delete"
+    },
+    {
+      "id": 81603,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81603/delete"
+    },
+    {
+      "id": 81604,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81604/delete"
+    },
+    {
+      "id": 81983,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81983/delete"
+    },
+    {
+      "id": 81982,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81982/delete"
+    },
+    {
+      "id": 81607,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81607/delete"
+    },
+    {
+      "id": 81606,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81606/delete"
+    },
+    {
+      "id": 81986,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81986/delete"
+    },
+    {
+      "id": 81985,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81985/delete"
+    },
+    {
+      "id": 81984,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81984/delete"
+    },
+    {
+      "id": 81605,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81605/delete"
+    },
+    {
+      "id": 81187,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81187/delete"
+    },
+    {
+      "id": 81184,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81184/delete"
+    },
+    {
+      "id": 81183,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81183/delete"
+    },
+    {
+      "id": 81185,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81185/delete"
+    },
+    {
+      "id": 81186,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81186/delete"
+    },
+    {
+      "id": 81188,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81188/delete"
+    },
+    {
+      "id": 81182,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81182/delete"
+    },
+    {
+      "id": 81975,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81975/delete"
+    },
+    {
+      "id": 81596,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81596/delete"
+    },
+    {
+      "id": 81977,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81977/delete"
+    },
+    {
+      "id": 81597,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81597/delete"
+    },
+    {
+      "id": 81599,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81599/delete"
+    },
+    {
+      "id": 81976,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81976/delete"
+    },
+    {
+      "id": 81600,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81600/delete"
+    },
+    {
+      "id": 81601,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81601/delete"
+    },
+    {
+      "id": 81598,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81598/delete"
+    },
+    {
+      "id": 81980,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81980/delete"
+    },
+    {
+      "id": 81602,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81602/delete"
+    },
+    {
+      "id": 81979,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81979/delete"
+    },
+    {
+      "id": 81978,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81978/delete"
+    },
+    {
+      "id": 81981,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81981/delete"
+    },
+    {
+      "id": 81195,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81195/delete"
+    },
+    {
+      "id": 81198,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81198/delete"
+    },
+    {
+      "id": 81194,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81194/delete"
+    },
+    {
+      "id": 81197,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81197/delete"
+    },
+    {
+      "id": 81196,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81196/delete"
+    },
+    {
+      "id": 81988,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81988/delete"
+    },
+    {
+      "id": 81611,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81611/delete"
+    },
+    {
+      "id": 81608,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81608/delete"
+    },
+    {
+      "id": 81612,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81612/delete"
+    },
+    {
+      "id": 81990,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81990/delete"
+    },
+    {
+      "id": 81991,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81991/delete"
+    },
+    {
+      "id": 81609,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81609/delete"
+    },
+    {
+      "id": 81989,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81989/delete"
+    },
+    {
+      "id": 81610,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81610/delete"
+    },
+    {
+      "id": 81987,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81987/delete"
+    },
+    {
+      "id": 80945,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80945/delete"
+    },
+    {
+      "id": 80946,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80946/delete"
+    },
+    {
+      "id": 80947,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80947/delete"
+    },
+    {
+      "id": 81359,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81359/delete"
+    },
+    {
+      "id": 81361,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81361/delete"
+    },
+    {
+      "id": 81739,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81739/delete"
+    },
+    {
+      "id": 81738,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81738/delete"
+    },
+    {
+      "id": 81737,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81737/delete"
+    },
+    {
+      "id": 81360,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81360/delete"
+    },
+    {
+      "id": 80962,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80962/delete"
+    },
+    {
+      "id": 81376,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81376/delete"
+    },
+    {
+      "id": 81755,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81755/delete"
+    },
+    {
+      "id": 80926,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80926/delete"
+    },
+    {
+      "id": 81728,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81728/delete"
+    },
+    {
+      "id": 81350,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81350/delete"
+    },
+    {
+      "id": 81201,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81201/delete"
+    },
+    {
+      "id": 81200,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81200/delete"
+    },
+    {
+      "id": 81202,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81202/delete"
+    },
+    {
+      "id": 81199,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81199/delete"
+    },
+    {
+      "id": 81994,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81994/delete"
+    },
+    {
+      "id": 81615,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81615/delete"
+    },
+    {
+      "id": 81993,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81993/delete"
+    },
+    {
+      "id": 81992,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81992/delete"
+    },
+    {
+      "id": 81995,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81995/delete"
+    },
+    {
+      "id": 81616,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81616/delete"
+    },
+    {
+      "id": 81613,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81613/delete"
+    },
+    {
+      "id": 81614,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81614/delete"
+    },
+    {
+      "id": 81206,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81206/delete"
+    },
+    {
+      "id": 81203,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81203/delete"
+    },
+    {
+      "id": 81205,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81205/delete"
+    },
+    {
+      "id": 81204,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81204/delete"
+    },
+    {
+      "id": 81998,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81998/delete"
+    },
+    {
+      "id": 81996,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81996/delete"
+    },
+    {
+      "id": 81997,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81997/delete"
+    },
+    {
+      "id": 81619,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81619/delete"
+    },
+    {
+      "id": 81617,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81617/delete"
+    },
+    {
+      "id": 81620,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81620/delete"
+    },
+    {
+      "id": 81618,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81618/delete"
+    },
+    {
+      "id": 81999,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81999/delete"
+    },
+    {
+      "id": 80964,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80964/delete"
+    },
+    {
+      "id": 80968,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80968/delete"
+    },
+    {
+      "id": 80967,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80967/delete"
+    },
+    {
+      "id": 80965,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80965/delete"
+    },
+    {
+      "id": 80963,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80963/delete"
+    },
+    {
+      "id": 80966,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80966/delete"
+    },
+    {
+      "id": 81759,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81759/delete"
+    },
+    {
+      "id": 81758,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81758/delete"
+    },
+    {
+      "id": 81382,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81382/delete"
+    },
+    {
+      "id": 81761,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81761/delete"
+    },
+    {
+      "id": 81379,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81379/delete"
+    },
+    {
+      "id": 81760,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81760/delete"
+    },
+    {
+      "id": 81380,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81380/delete"
+    },
+    {
+      "id": 81756,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81756/delete"
+    },
+    {
+      "id": 81381,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81381/delete"
+    },
+    {
+      "id": 81757,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81757/delete"
+    },
+    {
+      "id": 81377,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81377/delete"
+    },
+    {
+      "id": 81378,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81378/delete"
+    },
+    {
+      "id": 81211,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81211/delete"
+    },
+    {
+      "id": 81210,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81210/delete"
+    },
+    {
+      "id": 81207,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81207/delete"
+    },
+    {
+      "id": 81208,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81208/delete"
+    },
+    {
+      "id": 81209,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81209/delete"
+    },
+    {
+      "id": 81623,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81623/delete"
+    },
+    {
+      "id": 82001,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82001/delete"
+    },
+    {
+      "id": 81625,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81625/delete"
+    },
+    {
+      "id": 82004,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82004/delete"
+    },
+    {
+      "id": 82003,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82003/delete"
+    },
+    {
+      "id": 82000,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82000/delete"
+    },
+    {
+      "id": 81622,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81622/delete"
+    },
+    {
+      "id": 81621,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81621/delete"
+    },
+    {
+      "id": 82002,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82002/delete"
+    },
+    {
+      "id": 81624,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81624/delete"
+    },
+    {
+      "id": 81213,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81213/delete"
+    },
+    {
+      "id": 81212,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81212/delete"
+    },
+    {
+      "id": 81216,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81216/delete"
+    },
+    {
+      "id": 81215,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81215/delete"
+    },
+    {
+      "id": 81214,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81214/delete"
+    },
+    {
+      "id": 81629,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81629/delete"
+    },
+    {
+      "id": 82005,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82005/delete"
+    },
+    {
+      "id": 82006,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82006/delete"
+    },
+    {
+      "id": 82008,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82008/delete"
+    },
+    {
+      "id": 81628,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81628/delete"
+    },
+    {
+      "id": 81626,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81626/delete"
+    },
+    {
+      "id": 82009,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82009/delete"
+    },
+    {
+      "id": 82007,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82007/delete"
+    },
+    {
+      "id": 81630,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81630/delete"
+    },
+    {
+      "id": 81627,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81627/delete"
+    },
+    {
+      "id": 81218,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81218/delete"
+    },
+    {
+      "id": 81220,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81220/delete"
+    },
+    {
+      "id": 81222,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81222/delete"
+    },
+    {
+      "id": 81217,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81217/delete"
+    },
+    {
+      "id": 81219,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81219/delete"
+    },
+    {
+      "id": 81221,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81221/delete"
+    },
+    {
+      "id": 82015,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82015/delete"
+    },
+    {
+      "id": 81635,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81635/delete"
+    },
+    {
+      "id": 81636,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81636/delete"
+    },
+    {
+      "id": 81634,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81634/delete"
+    },
+    {
+      "id": 81632,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81632/delete"
+    },
+    {
+      "id": 82014,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82014/delete"
+    },
+    {
+      "id": 81631,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81631/delete"
+    },
+    {
+      "id": 82011,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82011/delete"
+    },
+    {
+      "id": 82013,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82013/delete"
+    },
+    {
+      "id": 81633,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81633/delete"
+    },
+    {
+      "id": 82012,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82012/delete"
+    },
+    {
+      "id": 82010,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82010/delete"
+    },
+    {
+      "id": 81224,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81224/delete"
+    },
+    {
+      "id": 81225,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81225/delete"
+    },
+    {
+      "id": 81227,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81227/delete"
+    },
+    {
+      "id": 81223,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81223/delete"
+    },
+    {
+      "id": 81226,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81226/delete"
+    },
+    {
+      "id": 82020,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82020/delete"
+    },
+    {
+      "id": 82019,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82019/delete"
+    },
+    {
+      "id": 81638,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81638/delete"
+    },
+    {
+      "id": 81637,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81637/delete"
+    },
+    {
+      "id": 81640,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81640/delete"
+    },
+    {
+      "id": 82017,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82017/delete"
+    },
+    {
+      "id": 82018,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82018/delete"
+    },
+    {
+      "id": 82016,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82016/delete"
+    },
+    {
+      "id": 81639,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81639/delete"
+    },
+    {
+      "id": 81641,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81641/delete"
+    },
+    {
+      "id": 81233,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81233/delete"
+    },
+    {
+      "id": 81230,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81230/delete"
+    },
+    {
+      "id": 81229,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81229/delete"
+    },
+    {
+      "id": 81232,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81232/delete"
+    },
+    {
+      "id": 81231,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81231/delete"
+    },
+    {
+      "id": 81228,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81228/delete"
+    },
+    {
+      "id": 82024,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82024/delete"
+    },
+    {
+      "id": 81646,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81646/delete"
+    },
+    {
+      "id": 81644,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81644/delete"
+    },
+    {
+      "id": 81643,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81643/delete"
+    },
+    {
+      "id": 81642,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81642/delete"
+    },
+    {
+      "id": 81647,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81647/delete"
+    },
+    {
+      "id": 82026,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82026/delete"
+    },
+    {
+      "id": 82022,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82022/delete"
+    },
+    {
+      "id": 81645,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81645/delete"
+    },
+    {
+      "id": 82023,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82023/delete"
+    },
+    {
+      "id": 82025,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82025/delete"
+    },
+    {
+      "id": 82021,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82021/delete"
+    },
+    {
+      "id": 81238,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81238/delete"
+    },
+    {
+      "id": 81240,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81240/delete"
+    },
+    {
+      "id": 81235,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81235/delete"
+    },
+    {
+      "id": 81234,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81234/delete"
+    },
+    {
+      "id": 81239,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81239/delete"
+    },
+    {
+      "id": 81237,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81237/delete"
+    },
+    {
+      "id": 81236,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81236/delete"
+    },
+    {
+      "id": 82029,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82029/delete"
+    },
+    {
+      "id": 82028,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82028/delete"
+    },
+    {
+      "id": 81653,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81653/delete"
+    },
+    {
+      "id": 82031,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82031/delete"
+    },
+    {
+      "id": 82033,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82033/delete"
+    },
+    {
+      "id": 81650,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81650/delete"
+    },
+    {
+      "id": 82027,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82027/delete"
+    },
+    {
+      "id": 82032,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82032/delete"
+    },
+    {
+      "id": 81649,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81649/delete"
+    },
+    {
+      "id": 81648,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81648/delete"
+    },
+    {
+      "id": 81654,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81654/delete"
+    },
+    {
+      "id": 82030,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82030/delete"
+    },
+    {
+      "id": 81652,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81652/delete"
+    },
+    {
+      "id": 81651,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81651/delete"
+    },
+    {
+      "id": 81241,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81241/delete"
+    },
+    {
+      "id": 81244,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81244/delete"
+    },
+    {
+      "id": 81242,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81242/delete"
+    },
+    {
+      "id": 81243,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81243/delete"
+    },
+    {
+      "id": 81245,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81245/delete"
+    },
+    {
+      "id": 82035,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82035/delete"
+    },
+    {
+      "id": 81658,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81658/delete"
+    },
+    {
+      "id": 82038,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82038/delete"
+    },
+    {
+      "id": 81655,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81655/delete"
+    },
+    {
+      "id": 82037,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82037/delete"
+    },
+    {
+      "id": 82034,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82034/delete"
+    },
+    {
+      "id": 81656,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81656/delete"
+    },
+    {
+      "id": 81659,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81659/delete"
+    },
+    {
+      "id": 82036,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82036/delete"
+    },
+    {
+      "id": 81657,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81657/delete"
+    },
+    {
+      "id": 81249,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81249/delete"
+    },
+    {
+      "id": 81247,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81247/delete"
+    },
+    {
+      "id": 81246,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81246/delete"
+    },
+    {
+      "id": 81250,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81250/delete"
+    },
+    {
+      "id": 81248,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81248/delete"
+    },
+    {
+      "id": 81663,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81663/delete"
+    },
+    {
+      "id": 81662,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81662/delete"
+    },
+    {
+      "id": 82042,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82042/delete"
+    },
+    {
+      "id": 81660,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81660/delete"
+    },
+    {
+      "id": 81661,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81661/delete"
+    },
+    {
+      "id": 81664,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81664/delete"
+    },
+    {
+      "id": 82043,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82043/delete"
+    },
+    {
+      "id": 82041,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82041/delete"
+    },
+    {
+      "id": 82039,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82039/delete"
+    },
+    {
+      "id": 82040,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82040/delete"
+    },
+    {
+      "id": 81255,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81255/delete"
+    },
+    {
+      "id": 81256,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81256/delete"
+    },
+    {
+      "id": 81254,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81254/delete"
+    },
+    {
+      "id": 81252,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81252/delete"
+    },
+    {
+      "id": 81253,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81253/delete"
+    },
+    {
+      "id": 81251,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81251/delete"
+    },
+    {
+      "id": 82045,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82045/delete"
+    },
+    {
+      "id": 82047,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82047/delete"
+    },
+    {
+      "id": 81669,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81669/delete"
+    },
+    {
+      "id": 81667,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81667/delete"
+    },
+    {
+      "id": 81668,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81668/delete"
+    },
+    {
+      "id": 81666,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81666/delete"
+    },
+    {
+      "id": 82049,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82049/delete"
+    },
+    {
+      "id": 82046,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82046/delete"
+    },
+    {
+      "id": 82044,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82044/delete"
+    },
+    {
+      "id": 82048,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82048/delete"
+    },
+    {
+      "id": 81670,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81670/delete"
+    },
+    {
+      "id": 81665,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81665/delete"
+    },
+    {
+      "id": 81257,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81257/delete"
+    },
+    {
+      "id": 81259,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81259/delete"
+    },
+    {
+      "id": 81260,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81260/delete"
+    },
+    {
+      "id": 81258,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81258/delete"
+    },
+    {
+      "id": 82052,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82052/delete"
+    },
+    {
+      "id": 82053,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82053/delete"
+    },
+    {
+      "id": 81673,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81673/delete"
+    },
+    {
+      "id": 82051,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82051/delete"
+    },
+    {
+      "id": 81672,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81672/delete"
+    },
+    {
+      "id": 81671,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81671/delete"
+    },
+    {
+      "id": 82050,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82050/delete"
+    },
+    {
+      "id": 81674,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81674/delete"
+    },
+    {
+      "id": 81265,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81265/delete"
+    },
+    {
+      "id": 81263,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81263/delete"
+    },
+    {
+      "id": 81266,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81266/delete"
+    },
+    {
+      "id": 81262,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81262/delete"
+    },
+    {
+      "id": 81261,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81261/delete"
+    },
+    {
+      "id": 81264,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81264/delete"
+    },
+    {
+      "id": 82054,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82054/delete"
+    },
+    {
+      "id": 81677,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81677/delete"
+    },
+    {
+      "id": 82056,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82056/delete"
+    },
+    {
+      "id": 82058,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82058/delete"
+    },
+    {
+      "id": 82057,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82057/delete"
+    },
+    {
+      "id": 82055,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82055/delete"
+    },
+    {
+      "id": 81679,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81679/delete"
+    },
+    {
+      "id": 81675,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81675/delete"
+    },
+    {
+      "id": 82059,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82059/delete"
+    },
+    {
+      "id": 81680,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81680/delete"
+    },
+    {
+      "id": 81678,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81678/delete"
+    },
+    {
+      "id": 81676,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81676/delete"
+    },
+    {
+      "id": 81268,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81268/delete"
+    },
+    {
+      "id": 81267,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81267/delete"
+    },
+    {
+      "id": 81269,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81269/delete"
+    },
+    {
+      "id": 81270,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81270/delete"
+    },
+    {
+      "id": 81271,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81271/delete"
+    },
+    {
+      "id": 81684,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81684/delete"
+    },
+    {
+      "id": 81682,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81682/delete"
+    },
+    {
+      "id": 82062,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82062/delete"
+    },
+    {
+      "id": 82063,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82063/delete"
+    },
+    {
+      "id": 82064,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82064/delete"
+    },
+    {
+      "id": 81681,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81681/delete"
+    },
+    {
+      "id": 82060,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82060/delete"
+    },
+    {
+      "id": 82061,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82061/delete"
+    },
+    {
+      "id": 81685,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81685/delete"
+    },
+    {
+      "id": 81683,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81683/delete"
+    },
+    {
+      "id": 80922,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80922/delete"
+    },
+    {
+      "id": 81727,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81727/delete"
+    },
+    {
+      "id": 81346,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81346/delete"
+    },
+    {
+      "id": 81293,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81293/delete"
+    },
+    {
+      "id": 81692,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81692/delete"
+    },
+    {
+      "id": 82071,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82071/delete"
+    },
+    {
+      "id": 81336,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81336/delete"
+    },
+    {
+      "id": 81334,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81334/delete"
+    },
+    {
+      "id": 81333,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81333/delete"
+    },
+    {
+      "id": 81335,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81335/delete"
+    },
+    {
+      "id": 81337,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81337/delete"
+    },
+    {
+      "id": 81718,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81718/delete"
+    },
+    {
+      "id": 82095,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82095/delete"
+    },
+    {
+      "id": 81720,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81720/delete"
+    },
+    {
+      "id": 82093,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82093/delete"
+    },
+    {
+      "id": 82094,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82094/delete"
+    },
+    {
+      "id": 82092,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82092/delete"
+    },
+    {
+      "id": 81717,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81717/delete"
+    },
+    {
+      "id": 81719,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81719/delete"
+    },
+    {
+      "id": 80934,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80934/delete"
+    },
+    {
+      "id": 80935,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80935/delete"
+    },
+    {
+      "id": 80903,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80903/delete"
+    },
+    {
+      "id": 81286,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81286/delete"
+    },
+    {
+      "id": 81280,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81280/delete"
+    },
+    {
+      "id": 81279,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81279/delete"
+    },
+    {
+      "id": 81287,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81287/delete"
+    },
+    {
+      "id": 81283,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81283/delete"
+    },
+    {
+      "id": 81290,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81290/delete"
+    },
+    {
+      "id": 81284,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81284/delete"
+    },
+    {
+      "id": 81282,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81282/delete"
+    },
+    {
+      "id": 81291,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81291/delete"
+    },
+    {
+      "id": 81292,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81292/delete"
+    },
+    {
+      "id": 81285,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81285/delete"
+    },
+    {
+      "id": 81289,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81289/delete"
+    },
+    {
+      "id": 81281,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81281/delete"
+    },
+    {
+      "id": 81278,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81278/delete"
+    },
+    {
+      "id": 81288,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81288/delete"
+    },
+    {
+      "id": 80940,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80940/delete"
+    },
+    {
+      "id": 80943,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80943/delete"
+    },
+    {
+      "id": 80942,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80942/delete"
+    },
+    {
+      "id": 80941,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80941/delete"
+    },
+    {
+      "id": 80939,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80939/delete"
+    },
+    {
+      "id": 81354,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81354/delete"
+    },
+    {
+      "id": 81733,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81733/delete"
+    },
+    {
+      "id": 81355,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81355/delete"
+    },
+    {
+      "id": 81356,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81356/delete"
+    },
+    {
+      "id": 81732,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81732/delete"
+    },
+    {
+      "id": 81353,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81353/delete"
+    },
+    {
+      "id": 81731,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81731/delete"
+    },
+    {
+      "id": 81734,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81734/delete"
+    },
+    {
+      "id": 81735,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81735/delete"
+    },
+    {
+      "id": 81357,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81357/delete"
+    },
+    {
+      "id": 81302,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81302/delete"
+    },
+    {
+      "id": 80908,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80908/delete"
+    },
+    {
+      "id": 81300,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81300/delete"
+    },
+    {
+      "id": 81301,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81301/delete"
+    },
+    {
+      "id": 81299,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81299/delete"
+    },
+    {
+      "id": 81298,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81298/delete"
+    },
+    {
+      "id": 80905,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80905/delete"
+    },
+    {
+      "id": 81297,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81297/delete"
+    },
+    {
+      "id": 81701,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81701/delete"
+    },
+    {
+      "id": 81698,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81698/delete"
+    },
+    {
+      "id": 81696,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81696/delete"
+    },
+    {
+      "id": 82075,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82075/delete"
+    },
+    {
+      "id": 81700,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81700/delete"
+    },
+    {
+      "id": 81697,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81697/delete"
+    },
+    {
+      "id": 81699,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81699/delete"
+    },
+    {
+      "id": 82076,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82076/delete"
+    },
+    {
+      "id": 81307,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81307/delete"
+    },
+    {
+      "id": 82081,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82081/delete"
+    },
+    {
+      "id": 81706,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81706/delete"
+    },
+    {
+      "id": 80937,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80937/delete"
+    },
+    {
+      "id": 81729,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81729/delete"
+    },
+    {
+      "id": 81351,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81351/delete"
+    },
+    {
+      "id": 81303,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81303/delete"
+    },
+    {
+      "id": 82077,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82077/delete"
+    },
+    {
+      "id": 81702,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81702/delete"
+    },
+    {
+      "id": 81342,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81342/delete"
+    },
+    {
+      "id": 82100,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82100/delete"
+    },
+    {
+      "id": 81725,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81725/delete"
+    },
+    {
+      "id": 80938,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80938/delete"
+    },
+    {
+      "id": 81352,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81352/delete"
+    },
+    {
+      "id": 81730,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81730/delete"
+    },
+    {
+      "id": 80952,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80952/delete"
+    },
+    {
+      "id": 80958,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80958/delete"
+    },
+    {
+      "id": 80961,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80961/delete"
+    },
+    {
+      "id": 80959,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80959/delete"
+    },
+    {
+      "id": 80956,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80956/delete"
+    },
+    {
+      "id": 80955,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80955/delete"
+    },
+    {
+      "id": 80953,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80953/delete"
+    },
+    {
+      "id": 80960,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80960/delete"
+    },
+    {
+      "id": 80954,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80954/delete"
+    },
+    {
+      "id": 80957,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80957/delete"
+    },
+    {
+      "id": 81747,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81747/delete"
+    },
+    {
+      "id": 81754,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81754/delete"
+    },
+    {
+      "id": 81375,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81375/delete"
+    },
+    {
+      "id": 81373,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81373/delete"
+    },
+    {
+      "id": 81372,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81372/delete"
+    },
+    {
+      "id": 81370,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81370/delete"
+    },
+    {
+      "id": 81749,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81749/delete"
+    },
+    {
+      "id": 81369,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81369/delete"
+    },
+    {
+      "id": 81368,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81368/delete"
+    },
+    {
+      "id": 81746,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81746/delete"
+    },
+    {
+      "id": 81744,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81744/delete"
+    },
+    {
+      "id": 81367,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81367/delete"
+    },
+    {
+      "id": 81371,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81371/delete"
+    },
+    {
+      "id": 81752,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81752/delete"
+    },
+    {
+      "id": 81745,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81745/delete"
+    },
+    {
+      "id": 81750,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81750/delete"
+    },
+    {
+      "id": 81753,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81753/delete"
+    },
+    {
+      "id": 81366,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81366/delete"
+    },
+    {
+      "id": 81374,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81374/delete"
+    },
+    {
+      "id": 81751,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81751/delete"
+    },
+    {
+      "id": 80977,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80977/delete"
+    },
+    {
+      "id": 80975,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80975/delete"
+    },
+    {
+      "id": 80976,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80976/delete"
+    },
+    {
+      "id": 80978,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80978/delete"
+    },
+    {
+      "id": 80974,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80974/delete"
+    },
+    {
+      "id": 81392,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81392/delete"
+    },
+    {
+      "id": 81767,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81767/delete"
+    },
+    {
+      "id": 81389,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81389/delete"
+    },
+    {
+      "id": 81391,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81391/delete"
+    },
+    {
+      "id": 81770,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81770/delete"
+    },
+    {
+      "id": 81388,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81388/delete"
+    },
+    {
+      "id": 81768,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81768/delete"
+    },
+    {
+      "id": 81769,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81769/delete"
+    },
+    {
+      "id": 81390,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81390/delete"
+    },
+    {
+      "id": 81771,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81771/delete"
+    },
+    {
+      "id": 80944,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80944/delete"
+    },
+    {
+      "id": 81358,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81358/delete"
+    },
+    {
+      "id": 81736,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81736/delete"
+    },
+    {
+      "id": 81343,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81343/delete"
+    },
+    {
+      "id": 82101,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82101/delete"
+    },
+    {
+      "id": 81726,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81726/delete"
+    },
+    {
+      "id": 81309,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81309/delete"
+    },
+    {
+      "id": 82083,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82083/delete"
+    },
+    {
+      "id": 81708,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81708/delete"
+    },
+    {
+      "id": 81275,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81275/delete"
+    },
+    {
+      "id": 81273,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81273/delete"
+    },
+    {
+      "id": 81274,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81274/delete"
+    },
+    {
+      "id": 81276,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81276/delete"
+    },
+    {
+      "id": 81277,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81277/delete"
+    },
+    {
+      "id": 81272,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81272/delete"
+    },
+    {
+      "id": 82067,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82067/delete"
+    },
+    {
+      "id": 81687,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81687/delete"
+    },
+    {
+      "id": 82068,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82068/delete"
+    },
+    {
+      "id": 82070,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82070/delete"
+    },
+    {
+      "id": 81688,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81688/delete"
+    },
+    {
+      "id": 82065,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82065/delete"
+    },
+    {
+      "id": 81691,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81691/delete"
+    },
+    {
+      "id": 81689,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81689/delete"
+    },
+    {
+      "id": 82066,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82066/delete"
+    },
+    {
+      "id": 81690,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81690/delete"
+    },
+    {
+      "id": 81686,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81686/delete"
+    },
+    {
+      "id": 82069,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82069/delete"
+    },
+    {
+      "id": 80936,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80936/delete"
+    },
+    {
+      "id": 81308,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81308/delete"
+    },
+    {
+      "id": 82082,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82082/delete"
+    },
+    {
+      "id": 81707,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81707/delete"
+    },
+    {
+      "id": 80951,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80951/delete"
+    },
+    {
+      "id": 80950,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80950/delete"
+    },
+    {
+      "id": 80948,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80948/delete"
+    },
+    {
+      "id": 80949,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80949/delete"
+    },
+    {
+      "id": 81740,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81740/delete"
+    },
+    {
+      "id": 81362,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81362/delete"
+    },
+    {
+      "id": 81743,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81743/delete"
+    },
+    {
+      "id": 81365,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81365/delete"
+    },
+    {
+      "id": 81741,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81741/delete"
+    },
+    {
+      "id": 81742,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81742/delete"
+    },
+    {
+      "id": 81364,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81364/delete"
+    },
+    {
+      "id": 81363,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81363/delete"
+    },
+    {
+      "id": 81306,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81306/delete"
+    },
+    {
+      "id": 81304,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81304/delete"
+    },
+    {
+      "id": 81305,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81305/delete"
+    },
+    {
+      "id": 81704,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81704/delete"
+    },
+    {
+      "id": 82080,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82080/delete"
+    },
+    {
+      "id": 81705,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81705/delete"
+    },
+    {
+      "id": 82079,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82079/delete"
+    },
+    {
+      "id": 82078,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/82078/delete"
+    },
+    {
+      "id": 81703,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81703/delete"
+    },
+    {
+      "id": 80973,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80973/delete"
+    },
+    {
+      "id": 80970,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80970/delete"
+    },
+    {
+      "id": 80971,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80971/delete"
+    },
+    {
+      "id": 80972,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80972/delete"
+    },
+    {
+      "id": 80969,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/80969/delete"
+    },
+    {
+      "id": 81383,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81383/delete"
+    },
+    {
+      "id": 81765,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81765/delete"
+    },
+    {
+      "id": 81385,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81385/delete"
+    },
+    {
+      "id": 81766,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81766/delete"
+    },
+    {
+      "id": 81763,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81763/delete"
+    },
+    {
+      "id": 81384,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81384/delete"
+    },
+    {
+      "id": 81764,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81764/delete"
+    },
+    {
+      "id": 81386,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81386/delete"
+    },
+    {
+      "id": 81387,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81387/delete"
+    },
+    {
+      "id": 81762,
+      "title": "Без названия",
+      "status": "error",
+      "msg": "Cannot DELETE /api/offers/81762/delete"
+    }
+  ]
+}

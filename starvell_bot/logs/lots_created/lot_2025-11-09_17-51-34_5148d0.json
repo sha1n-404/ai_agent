@@ -1,0 +1,26 @@
+{
+  "timestamp": "2025-11-09_17-51-34",
+  "http_code": 400,
+  "message": "Некорректная цена",
+  "payload": {
+    "type": "LOT",
+    "categoryId": 133,
+    "subCategoryId": 460,
+    "price": 499,
+    "currency": "RUB",
+    "isActive": true,
+    "availability": 999999,
+    "goods": [],
+    "descriptions": {
+      "rus": {
+        "briefDescription": "Название лота",
+        "description": "Описание"
+      }
+    },
+    "postPaymentMessage": "Спасибо за покупку!"
+  },
+  "response": {
+    "success": false,
+    "message": "Некорректная цена"
+  }
+}

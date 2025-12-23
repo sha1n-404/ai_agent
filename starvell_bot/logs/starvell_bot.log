@@ -1,0 +1,1022 @@
+2025-12-06 15:08:17 - StarVellAPI.runner - INFO - [Runner.__init__] Инициализация Runner
+2025-12-06 15:08:17 - StarVellAPI.runner - INFO - [Runner.__init__] my_id=93213, my_username=testtest
+2025-12-06 15:08:17 - StarVellAPI.runner - INFO - [Runner.listen] Runner запущен, ожидание событий...
+2025-12-06 15:08:17 - StarVellBot.aiogram - INFO - activation_password loaded: set
+2025-12-06 15:08:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:08:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:08:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:08:18 - StarVellAPI.runner - INFO - [Runner.listen] Первая инициализация
+2025-12-06 15:08:18 - StarVellAPI.runner - INFO - [Runner.listen] Найдено чатов: 3
+2025-12-06 15:08:18 - StarVellAPI.events - DEBUG - [events.ChatShortcut] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, name=DonateGames, unread_count=0
+2025-12-06 15:08:18 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=initial_chat, tag=init
+2025-12-06 15:08:18 - StarVellAPI.events - DEBUG - [events.InitialChatEvent] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a
+2025-12-06 15:08:18 - StarVellAPI.events - DEBUG - [events.ChatShortcut] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, name=STARVELL, unread_count=3
+2025-12-06 15:08:18 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=initial_chat, tag=init
+2025-12-06 15:08:18 - StarVellAPI.events - DEBUG - [events.InitialChatEvent] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a
+2025-12-06 15:08:18 - StarVellAPI.events - DEBUG - [events.ChatShortcut] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, name=dadaya, unread_count=0
+2025-12-06 15:08:18 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=initial_chat, tag=init
+2025-12-06 15:08:18 - StarVellAPI.events - DEBUG - [events.InitialChatEvent] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f
+2025-12-06 15:08:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:08:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:18 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=None, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:08:18 - StarVellAPI.common.types - DEBUG - [types.User] id=93213, username=testtest
+2025-12-06 15:08:18 - StarVellAPI.common.types - DEBUG - [types.Message] id=019adba9-835f-0ba4-1d15-ba223e60bfe2, chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, author=testtest(93213), type=NOTIFICATION, content_len=0
+2025-12-06 15:08:18 - StarVellAPI.runner - DEBUG - [Runner.listen] Системное сообщение, пропуск
+2025-12-06 15:08:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:08:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:18 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=None, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:08:18 - StarVellAPI.common.types - DEBUG - [types.User] id=106, username=STARVELL
+2025-12-06 15:08:18 - StarVellAPI.common.types - DEBUG - [types.Message] id=019adba8-1da0-d79d-81c4-2bcc32da1a4b, chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, author=STARVELL(106), type=DEFAULT, content_len=648
+2025-12-06 15:08:18 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=new_message, tag=msg
+2025-12-06 15:08:18 - StarVellAPI.events - DEBUG - [events.NewMessageEvent] msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b, chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, author=STARVELL
+2025-12-06 15:08:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:08:19 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:19 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=None, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:08:19 - StarVellAPI.common.types - DEBUG - [types.User] id=93213, username=testtest
+2025-12-06 15:08:19 - StarVellAPI.common.types - DEBUG - [types.Message] id=019a937c-8d84-9187-493a-db292cd5f938, chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, author=testtest(93213), type=DEFAULT, content_len=2
+2025-12-06 15:08:19 - StarVellAPI.runner - INFO - [Runner.listen] Моё сообщение игнорируется msg=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:08:19 - StarVellAPI.runner - DEBUG - [Runner.listen] yield type=initial_chat
+2025-12-06 15:08:19 - StarVellAPI.runner - DEBUG - [Runner.listen] yield type=initial_chat
+2025-12-06 15:08:19 - StarVellAPI.runner - DEBUG - [Runner.listen] yield type=initial_chat
+2025-12-06 15:08:19 - StarVellAPI.runner - DEBUG - [Runner.listen] yield type=new_message
+2025-12-06 15:08:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:08:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:08:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:08:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:08:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:25 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:08:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:08:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:25 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:08:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:08:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:25 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:08:31 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:08:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:08:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:08:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:08:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:32 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:08:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:08:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:32 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:08:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:08:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:32 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:08:38 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:08:38 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:08:38 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:08:38 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:08:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:39 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:08:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:08:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:39 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:08:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:08:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:39 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:08:45 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:08:45 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:08:45 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:08:45 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:08:45 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:45 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:08:45 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:08:45 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:45 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:08:45 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:08:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:46 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:08:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:08:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:08:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:08:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:08:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:52 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:08:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:08:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:52 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:08:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:08:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:52 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:08:58 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:08:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:08:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:08:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:08:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:59 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:08:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:08:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:59 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:08:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:08:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:08:59 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:09:05 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:09:05 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:09:05 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:09:05 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:09:06 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:06 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:09:06 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:09:06 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:06 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:09:06 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:09:06 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:06 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:09:12 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:09:12 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:09:12 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:09:12 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:09:12 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:12 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:09:12 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:09:12 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:12 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:09:12 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:09:12 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:12 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:09:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:09:19 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:09:19 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:09:19 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:09:19 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:19 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:09:19 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:09:19 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:19 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:09:19 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:09:19 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:19 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:09:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:09:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:09:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:09:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:09:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:25 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:09:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:09:26 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:26 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:09:26 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:09:26 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:26 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:09:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:09:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:09:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:09:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:09:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:32 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:09:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:09:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:32 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:09:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:09:33 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:33 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:09:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:09:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:09:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:09:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:09:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:39 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:09:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:09:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:39 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:09:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:09:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:39 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:09:45 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:09:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:09:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:09:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:09:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:46 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:09:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:09:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:46 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:09:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:09:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:46 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:09:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:09:53 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:09:53 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:09:53 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:09:53 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:53 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:09:53 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:09:53 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:53 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:09:53 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:09:53 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:09:53 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:09:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:09:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:09:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:09:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:10:00 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:00 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:10:00 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:10:00 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:00 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:10:00 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:10:00 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:00 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:10:06 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:10:07 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:10:07 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:10:07 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:10:07 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:07 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:10:07 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:10:07 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:07 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:10:07 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:10:08 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:08 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:10:14 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:10:14 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:10:14 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:10:14 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:10:15 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:15 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:10:15 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:10:15 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:15 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:10:15 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:10:15 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:15 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:10:21 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:10:21 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:10:21 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:10:21 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:10:21 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:21 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:10:21 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:10:21 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:21 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:10:21 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:10:22 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:22 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:10:28 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:10:28 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:10:28 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:10:28 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:10:28 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:28 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:10:28 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:10:28 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:28 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:10:28 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:10:28 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:28 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:10:34 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:10:35 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:10:35 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:10:35 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:10:36 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:36 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:10:36 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:10:36 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:36 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:10:36 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:10:36 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:36 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:10:42 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:10:42 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:10:42 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:10:42 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:10:43 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:43 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:10:43 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:10:43 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:43 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:10:43 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:10:43 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:43 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:10:49 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:10:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:10:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:10:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:10:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:50 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:10:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:10:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:50 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:10:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:10:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:50 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:10:56 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:10:56 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:10:56 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:10:56 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:10:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:57 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:10:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:10:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:57 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:10:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:10:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:10:57 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:11:03 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:11:03 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:11:03 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:11:03 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:11:03 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:03 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:11:03 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:11:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:04 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:11:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:11:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:04 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:11:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:11:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:11:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:11:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:11:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:10 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:11:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:11:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:10 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:11:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:11:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:10 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:11:16 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:11:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:11:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:11:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:11:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:17 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:11:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:11:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:17 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:11:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:11:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:17 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:11:23 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:11:23 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:11:23 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:11:23 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:11:24 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:24 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:11:24 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:11:24 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:24 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:11:24 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:11:24 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:24 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:11:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:11:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:11:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:11:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:11:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:30 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:11:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:11:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:30 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:11:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:11:31 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:31 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:11:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:11:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:11:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:11:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:11:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:37 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:11:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:11:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:37 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:11:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:11:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:37 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:11:43 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:11:43 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:11:43 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:11:43 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:11:44 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:44 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:11:44 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:11:44 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:44 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:11:44 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:11:44 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:44 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:11:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:11:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:11:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:11:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:11:51 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:51 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:11:51 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:11:51 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:51 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:11:51 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:11:51 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:51 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:11:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:11:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:11:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:11:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:11:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:57 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:11:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:11:58 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:58 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:11:58 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:11:58 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:11:58 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:12:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:12:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:12:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:12:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:12:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:04 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:12:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:12:05 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:05 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:12:05 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:12:05 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:05 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:12:11 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:12:11 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:12:11 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:12:11 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:12:11 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:11 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:12:11 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:12:11 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:11 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:12:11 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:12:12 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:12 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:12:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:12:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:12:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:12:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:12:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:18 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:12:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:12:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:18 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:12:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:12:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:18 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:12:24 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:12:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:12:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:12:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:12:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:25 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:12:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:12:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:25 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:12:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:12:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:25 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:12:31 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:12:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:12:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:12:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:12:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:32 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:12:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:12:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:32 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:12:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:12:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:32 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:12:38 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:12:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:12:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:12:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:12:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:39 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:12:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:12:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:39 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:12:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:12:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:39 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:12:45 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:12:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:12:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:12:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:12:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:46 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:12:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:12:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:46 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:12:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:12:46 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:46 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:12:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:12:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:12:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:12:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:12:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:52 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:12:52 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:12:53 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:53 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:12:53 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:12:53 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:53 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:12:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:12:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:12:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:12:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:12:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:59 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:12:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:12:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:59 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:12:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:12:59 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:12:59 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:13:05 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:13:06 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:13:06 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:13:06 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:13:06 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:06 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:13:06 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:13:06 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:06 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:13:06 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:13:06 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:06 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:13:12 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:13:13 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:13:13 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:13:13 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:13:13 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:13 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:13:13 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:13:13 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:13 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:13:13 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:13:14 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:14 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:13:20 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:13:20 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:13:20 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:13:20 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:13:20 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:20 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:13:20 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:13:20 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:20 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:13:20 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:13:20 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:20 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:13:26 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:13:27 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:13:27 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:13:27 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:13:27 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:27 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:13:27 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:13:27 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:27 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:13:27 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:13:27 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:27 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:13:33 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:13:34 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:13:34 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:13:34 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:13:34 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:34 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:13:34 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:13:34 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:34 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:13:34 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:13:34 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:34 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:13:40 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:13:41 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:13:41 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:13:41 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:13:41 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:41 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:13:41 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:13:41 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:41 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:13:41 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:13:41 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:41 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:13:47 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:13:48 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:13:48 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:13:48 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:13:48 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:48 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:13:48 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:13:48 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:48 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:13:48 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:13:48 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:48 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:13:54 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:13:55 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:13:55 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:13:55 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:13:55 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:55 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:13:55 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:13:55 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:55 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:13:55 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:13:55 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:13:55 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:14:01 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:14:02 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:14:02 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:14:02 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:14:02 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:02 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:14:02 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:14:02 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:02 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:14:02 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:14:02 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:02 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:14:08 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:14:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:14:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:14:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:14:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:10 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:14:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:14:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:10 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:14:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:14:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:10 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:14:16 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:14:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:14:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:14:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:14:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:17 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:14:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:14:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:17 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:14:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:14:17 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:17 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:14:23 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:14:23 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:14:23 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:14:23 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:14:24 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:24 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:14:24 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:14:24 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:24 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:14:24 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:14:24 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:24 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:14:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:14:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:14:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:14:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:14:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:30 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:14:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:14:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:30 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:14:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:14:30 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:30 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:14:36 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:14:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:14:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:14:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:14:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:37 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:14:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:14:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:37 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:14:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:14:37 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:37 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:14:43 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:14:44 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:14:44 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:14:44 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:14:44 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:44 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:14:44 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:14:44 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:44 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:14:44 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:14:44 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:44 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:14:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:14:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:14:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:14:50 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:14:51 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:51 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:14:51 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:14:51 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:51 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:14:51 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:14:51 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:51 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:14:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:14:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:14:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:14:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:14:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:57 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:14:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:14:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:57 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:14:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:14:57 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:14:57 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:15:03 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:15:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:15:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:15:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:15:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:15:04 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba5-0c6b-7d80-9dff-01d26907f32a, last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2, msg_id=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:15:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, payload={'chatId': '019adba8-1d90-287a-08b4-446c8e48f44a', 'limit': 1}
+2025-12-06 15:15:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:15:04 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019adba8-1d90-287a-08b4-446c8e48f44a, last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b, msg_id=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:15:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, payload={'chatId': '019a20bc-3a20-bdad-91db-f9a91729d45f', 'limit': 1}
+2025-12-06 15:15:04 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] status=200
+2025-12-06 15:15:04 - StarVellAPI.runner - DEBUG - [Runner.listen] chat=019a20bc-3a20-bdad-91db-f9a91729d45f, last_seen=019a937c-8d84-9187-493a-db292cd5f938, msg_id=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:15:10 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:15:11 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:15:11 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] chats_count=3
+2025-12-06 15:15:11 - StarVellAPI.runner - DEBUG - [Runner._fetch_last_message] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, payload={'chatId': '019adba5-0c6b-7d80-9dff-01d26907f32a', 'limit': 1}
+2025-12-06 15:15:17 - StarVellAPI.runner - INFO - [Runner.__init__] Инициализация Runner
+2025-12-06 15:15:17 - StarVellAPI.runner - INFO - [Runner.__init__] my_id=93213, my_username=testtest
+2025-12-06 15:15:17 - StarVellAPI.runner - INFO - [Runner.listen] Runner запущен, ожидание событий...
+2025-12-06 15:15:17 - StarVellBot.aiogram - INFO - activation_password loaded: set
+2025-12-06 15:15:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:15:18 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:15:18 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #1 =====
+2025-12-06 15:15:18 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:15:18 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:15:18 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:15:18 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:15:18 - StarVellAPI.runner - INFO - [Runner.listen] Первая инициализация
+2025-12-06 15:15:18 - StarVellAPI.runner - INFO - [Runner.listen] Найдено чатов: 3
+2025-12-06 15:15:18 - StarVellAPI.events - DEBUG - [events.ChatShortcut] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a, name=DonateGames, unread_count=0
+2025-12-06 15:15:18 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=initial_chat, tag=init
+2025-12-06 15:15:18 - StarVellAPI.events - DEBUG - [events.InitialChatEvent] chat_id=019adba5-0c6b-7d80-9dff-01d26907f32a
+2025-12-06 15:15:18 - StarVellAPI.runner - INFO - [Runner.init] seed last_seen chat=019adba5-0c6b-7d80-9dff-01d26907f32a msg=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:15:18 - StarVellAPI.events - DEBUG - [events.ChatShortcut] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a, name=STARVELL, unread_count=3
+2025-12-06 15:15:18 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=initial_chat, tag=init
+2025-12-06 15:15:18 - StarVellAPI.events - DEBUG - [events.InitialChatEvent] chat_id=019adba8-1d90-287a-08b4-446c8e48f44a
+2025-12-06 15:15:18 - StarVellAPI.runner - INFO - [Runner.init] seed last_seen chat=019adba8-1d90-287a-08b4-446c8e48f44a msg=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:15:18 - StarVellAPI.events - DEBUG - [events.ChatShortcut] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f, name=dadaya, unread_count=0
+2025-12-06 15:15:18 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=initial_chat, tag=init
+2025-12-06 15:15:18 - StarVellAPI.events - DEBUG - [events.InitialChatEvent] chat_id=019a20bc-3a20-bdad-91db-f9a91729d45f
+2025-12-06 15:15:18 - StarVellAPI.runner - INFO - [Runner.init] seed last_seen chat=019a20bc-3a20-bdad-91db-f9a91729d45f msg=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:15:19 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:15:19 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:15:19 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:15:19 - StarVellAPI.runner - INFO - [Runner.listen] yield event type=initial_chat
+2025-12-06 15:15:19 - StarVellAPI.runner - INFO - [Runner.listen] yield event type=initial_chat
+2025-12-06 15:15:19 - StarVellAPI.runner - INFO - [Runner.listen] yield event type=initial_chat
+2025-12-06 15:15:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:15:25 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:15:25 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #2 =====
+2025-12-06 15:15:25 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:15:25 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:15:25 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:15:25 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:15:25 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:15:26 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:15:26 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:15:32 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:15:33 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:15:33 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #3 =====
+2025-12-06 15:15:33 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:15:33 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:15:33 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:15:33 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:15:33 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:15:33 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:15:33 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:15:39 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:15:40 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:15:40 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #4 =====
+2025-12-06 15:15:40 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:15:40 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:15:40 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:15:40 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:15:40 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:15:40 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:15:40 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:15:47 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] GET https://starvell.com/_next/data/1cuWRQhz0wF3Dle6aRtIO/chat.json
+2025-12-06 15:15:47 - StarVellAPI.runner - DEBUG - [Runner._fetch_chats] status=200
+2025-12-06 15:15:47 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #5 =====
+2025-12-06 15:15:47 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:15:47 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:15:47 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:15:47 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:15:47 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:15:47 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:15:47 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:18:49 - StarVellAPI.runner - INFO - [Runner.__init__] Инициализация Runner
+2025-12-06 15:18:49 - StarVellAPI.runner - INFO - [Runner.__init__] session_id загружен: e56cde86-6ca...
+2025-12-06 15:18:49 - StarVellAPI.runner - INFO - [Runner.__init__] my_id=93213, my_username=testtest
+2025-12-06 15:18:49 - StarVellAPI.runner - INFO - [Runner.listen] Runner запущен, ожидание событий...
+2025-12-06 15:18:49 - StarVellBot.aiogram - INFO - activation_password loaded: set
+2025-12-06 15:18:50 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #1 =====
+2025-12-06 15:18:50 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:18:50 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:18:50 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:18:50 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:18:50 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=initial_chat, tag=OGkZRRA1TJGMyRL6
+2025-12-06 15:18:50 - StarVellAPI.runner - WARNING - [Runner.init] Ошибка создания InitialChatEvent: 'dict' object has no attribute 'chat_id'
+2025-12-06 15:18:50 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=initial_chat, tag=OGkZRRA1TJGMyRL6
+2025-12-06 15:18:50 - StarVellAPI.runner - WARNING - [Runner.init] Ошибка создания InitialChatEvent: 'dict' object has no attribute 'chat_id'
+2025-12-06 15:18:50 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=initial_chat, tag=OGkZRRA1TJGMyRL6
+2025-12-06 15:18:50 - StarVellAPI.runner - WARNING - [Runner.init] Ошибка создания InitialChatEvent: 'dict' object has no attribute 'chat_id'
+2025-12-06 15:18:50 - StarVellAPI.runner - INFO - [Runner.init] seed last_seen chat=019adba5-0c6b-7d80-9dff-01d26907f32a msg=019adba9-835f-0ba4-1d15-ba223e60bfe2
+2025-12-06 15:18:50 - StarVellAPI.runner - INFO - [Runner.init] seed last_seen chat=019adba8-1d90-287a-08b4-446c8e48f44a msg=019adba8-1da0-d79d-81c4-2bcc32da1a4b
+2025-12-06 15:18:50 - StarVellAPI.runner - INFO - [Runner.init] seed last_seen chat=019a20bc-3a20-bdad-91db-f9a91729d45f msg=019a937c-8d84-9187-493a-db292cd5f938
+2025-12-06 15:18:57 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #2 =====
+2025-12-06 15:18:57 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:18:57 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:18:57 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:18:57 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:18:57 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2 unread=0
+2025-12-06 15:18:57 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a scan_skip (no unread & no id diff)
+2025-12-06 15:18:57 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b unread=3
+2025-12-06 15:18:58 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938 unread=0
+2025-12-06 15:18:58 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f scan_skip (no unread & no id diff)
+2025-12-06 15:19:04 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #3 =====
+2025-12-06 15:19:04 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:19:04 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:19:04 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:19:04 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:19:05 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2 unread=0
+2025-12-06 15:19:05 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a scan_skip (no unread & no id diff)
+2025-12-06 15:19:05 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b unread=3
+2025-12-06 15:19:06 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938 unread=0
+2025-12-06 15:19:06 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f scan_skip (no unread & no id diff)
+2025-12-06 15:19:13 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #4 =====
+2025-12-06 15:19:13 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:19:13 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:19:13 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:19:13 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:19:13 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2 unread=0
+2025-12-06 15:19:13 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a scan_skip (no unread & no id diff)
+2025-12-06 15:19:13 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b unread=3
+2025-12-06 15:19:14 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938 unread=0
+2025-12-06 15:19:14 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f scan_skip (no unread & no id diff)
+2025-12-06 15:19:20 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #5 =====
+2025-12-06 15:19:20 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:19:20 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:19:20 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:19:20 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:19:20 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2 unread=0
+2025-12-06 15:19:20 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a scan_skip (no unread & no id diff)
+2025-12-06 15:19:21 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b unread=3
+2025-12-06 15:19:21 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938 unread=0
+2025-12-06 15:19:21 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f scan_skip (no unread & no id diff)
+2025-12-06 15:19:28 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #6 =====
+2025-12-06 15:19:28 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:19:28 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:19:28 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:19:28 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:19:28 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2 unread=0
+2025-12-06 15:19:28 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a scan_skip (no unread & no id diff)
+2025-12-06 15:19:28 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b unread=3
+2025-12-06 15:19:28 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938 unread=0
+2025-12-06 15:19:28 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f scan_skip (no unread & no id diff)
+2025-12-06 15:19:35 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #7 =====
+2025-12-06 15:19:35 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:19:35 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:19:35 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:19:35 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:19:35 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2 unread=0
+2025-12-06 15:19:35 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a scan_skip (no unread & no id diff)
+2025-12-06 15:19:35 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b unread=3
+2025-12-06 15:19:36 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938 unread=0
+2025-12-06 15:19:36 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f scan_skip (no unread & no id diff)
+2025-12-06 15:19:43 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #8 =====
+2025-12-06 15:19:43 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:19:43 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:19:43 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:19:43 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:19:43 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2 unread=0
+2025-12-06 15:19:43 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a scan_skip (no unread & no id diff)
+2025-12-06 15:19:43 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b unread=3
+2025-12-06 15:19:44 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938 unread=0
+2025-12-06 15:19:44 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f scan_skip (no unread & no id diff)
+2025-12-06 15:19:50 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #9 =====
+2025-12-06 15:19:50 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:19:50 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:19:50 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:19:50 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:19:51 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2 unread=0
+2025-12-06 15:19:51 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a scan_skip (no unread & no id diff)
+2025-12-06 15:19:51 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b unread=3
+2025-12-06 15:19:51 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938 unread=0
+2025-12-06 15:19:51 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f scan_skip (no unread & no id diff)
+2025-12-06 15:19:59 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #10 =====
+2025-12-06 15:19:59 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:19:59 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:19:59 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:19:59 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:19:59 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2 unread=0
+2025-12-06 15:19:59 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a scan_skip (no unread & no id diff)
+2025-12-06 15:19:59 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b unread=3
+2025-12-06 15:19:59 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938 unread=0
+2025-12-06 15:19:59 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f scan_skip (no unread & no id diff)
+2025-12-06 15:20:06 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #11 =====
+2025-12-06 15:20:06 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:20:06 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:20:06 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:20:06 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:20:07 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2 unread=0
+2025-12-06 15:20:07 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a scan_skip (no unread & no id diff)
+2025-12-06 15:20:07 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b unread=3
+2025-12-06 15:20:08 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938 unread=0
+2025-12-06 15:20:08 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f scan_skip (no unread & no id diff)
+2025-12-06 15:20:15 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #12 =====
+2025-12-06 15:20:15 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:20:15 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:20:15 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:20:15 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:20:15 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2 unread=0
+2025-12-06 15:20:15 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a scan_skip (no unread & no id diff)
+2025-12-06 15:20:15 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b unread=3
+2025-12-06 15:20:15 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938 unread=0
+2025-12-06 15:20:15 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f scan_skip (no unread & no id diff)
+2025-12-06 15:20:22 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #13 =====
+2025-12-06 15:20:22 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:20:22 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:20:22 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:20:22 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:20:22 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2 unread=0
+2025-12-06 15:20:22 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a scan_skip (no unread & no id diff)
+2025-12-06 15:20:22 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b unread=3
+2025-12-06 15:20:23 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938 unread=0
+2025-12-06 15:20:23 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f scan_skip (no unread & no id diff)
+2025-12-06 15:20:29 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #14 =====
+2025-12-06 15:20:29 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=3
+2025-12-06 15:20:29 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a unread=0 participants=['DonateGames', 'testtest (me)'] lastMessage.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T23:45:10.861091+03:00 content=''
+2025-12-06 15:20:29 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a unread=3 participants=['STARVELL', 'testtest (me)'] lastMessage.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T23:43:39.296+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:20:29 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f unread=0 participants=['dadaya', 'testtest (me)'] lastMessage.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T23:23:24.805401+03:00 content='af'
+2025-12-06 15:20:30 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a api_last.id=019adba9-835f-0ba4-1d15-ba223e60bfe2 type=NOTIFICATION createdAt=2025-12-01T20:45:10.861Z content='' last_seen=019adba9-835f-0ba4-1d15-ba223e60bfe2 unread=0
+2025-12-06 15:20:30 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019adba5-0c6b-7d80-9dff-01d26907f32a scan_skip (no unread & no id diff)
+2025-12-06 15:20:30 - StarVellAPI.runner - INFO - [Runner.poll] chat=019adba8-1d90-287a-08b4-446c8e48f44a api_last.id=019adba8-1da0-d79d-81c4-2bcc32da1a4b type=DEFAULT createdAt=2025-12-01T20:43:39.296Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019adba8-1da0-d79d-81c4-2bcc32da1a4b unread=3
+2025-12-06 15:20:30 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f api_last.id=019a937c-8d84-9187-493a-db292cd5f938 type=DEFAULT createdAt=2025-11-17T20:23:24.805Z content='af' last_seen=019a937c-8d84-9187-493a-db292cd5f938 unread=0
+2025-12-06 15:20:30 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a20bc-3a20-bdad-91db-f9a91729d45f scan_skip (no unread & no id diff)
+2025-12-06 15:25:52 - StarVellAPI.runner - INFO - [Runner.__init__] Инициализация Runner
+2025-12-06 15:25:52 - StarVellAPI.runner - INFO - [Runner.__init__] session_id загружен: bd75bde6-9b7...
+2025-12-06 15:25:52 - StarVellAPI.runner - INFO - [Runner.__init__] my_id=100920, my_username=fondava
+2025-12-06 15:25:52 - StarVellAPI.runner - INFO - [Runner.listen] Runner запущен, ожидание событий...
+2025-12-06 15:25:52 - StarVellBot.aiogram - INFO - activation_password loaded: set
+2025-12-06 15:25:53 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #1 =====
+2025-12-06 15:25:53 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=5
+2025-12-06 15:25:53 - StarVellAPI.runner - INFO - [Runner.poll] chat=019af396-a422-f45a-66eb-1cc484c2c0a1 unread=0 participants=['fondava (me)', 'fasasfsafasf'] lastMessage.id=019af3d0-fdc1-04bf-13cd-8ead45944238 type=DEFAULT createdAt=2025-12-06T16:19:11.298602+03:00 content='почему не видно мои сообщения'
+2025-12-06 15:25:53 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a78d9-4c9b-3605-19a1-b9ca65840409 unread=0 participants=['fondava (me)', 'fondav4ikk'] lastMessage.id=019a9727-b2fb-0d07-49ab-46eebd19ba09 type=DEFAULT createdAt=2025-11-18T16:29:12.701538+03:00 content='fasfasasfasf'
+2025-12-06 15:25:53 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a766a-b10a-be09-8df9-88cd142cf3cc unread=0 participants=['Def2', 'fondava (me)'] lastMessage.id=019a76f2-1190-ecf6-c989-d004d15ee24a type=DEFAULT createdAt=2025-11-12T10:22:47.057711+03:00 content='ку'
+2025-12-06 15:25:53 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a5ce4-2b4d-2095-5199-9dc3ff90c28a unread=0 participants=['injirka', 'fondava (me)'] lastMessage.id=019a5ce4-f30a-aca7-f82e-362e698a3219 type=DEFAULT createdAt=2025-11-07T08:58:19.658+03:00 content='Ваше предложение (https://starvell.com/offers/78342) было удалено по причине: "2'
+2025-12-06 15:25:53 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a5993-f3d9-768c-50ed-7be44316e5f8 unread=0 participants=['STARVELL', 'fondava (me)'] lastMessage.id=019a5993-f40a-c8f5-630c-2dadb85bbb83 type=DEFAULT createdAt=2025-11-06T17:30:59.85+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:25:53 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=initial_chat, tag=WXrRrrbNWY1nZyfK
+2025-12-06 15:25:53 - StarVellAPI.runner - WARNING - [Runner.init] Ошибка создания InitialChatEvent: 'dict' object has no attribute 'chat_id'
+2025-12-06 15:25:53 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=initial_chat, tag=WXrRrrbNWY1nZyfK
+2025-12-06 15:25:53 - StarVellAPI.runner - WARNING - [Runner.init] Ошибка создания InitialChatEvent: 'dict' object has no attribute 'chat_id'
+2025-12-06 15:25:53 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=initial_chat, tag=WXrRrrbNWY1nZyfK
+2025-12-06 15:25:53 - StarVellAPI.runner - WARNING - [Runner.init] Ошибка создания InitialChatEvent: 'dict' object has no attribute 'chat_id'
+2025-12-06 15:25:53 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=initial_chat, tag=WXrRrrbNWY1nZyfK
+2025-12-06 15:25:53 - StarVellAPI.runner - WARNING - [Runner.init] Ошибка создания InitialChatEvent: 'dict' object has no attribute 'chat_id'
+2025-12-06 15:25:53 - StarVellAPI.events - DEBUG - [events.BaseEvent] type=initial_chat, tag=WXrRrrbNWY1nZyfK
+2025-12-06 15:25:53 - StarVellAPI.runner - WARNING - [Runner.init] Ошибка создания InitialChatEvent: 'dict' object has no attribute 'chat_id'
+2025-12-06 15:25:53 - StarVellAPI.runner - INFO - [Runner.init] seed last_seen chat=019af396-a422-f45a-66eb-1cc484c2c0a1 msg=019af3d0-fdc1-04bf-13cd-8ead45944238
+2025-12-06 15:25:53 - StarVellAPI.runner - INFO - [Runner.init] seed last_seen chat=019a78d9-4c9b-3605-19a1-b9ca65840409 msg=019a9727-b2fb-0d07-49ab-46eebd19ba09
+2025-12-06 15:25:53 - StarVellAPI.runner - INFO - [Runner.init] seed last_seen chat=019a766a-b10a-be09-8df9-88cd142cf3cc msg=019a76f2-1190-ecf6-c989-d004d15ee24a
+2025-12-06 15:25:54 - StarVellAPI.runner - INFO - [Runner.init] seed last_seen chat=019a5ce4-2b4d-2095-5199-9dc3ff90c28a msg=019a5ce4-f30a-aca7-f82e-362e698a3219
+2025-12-06 15:25:54 - StarVellAPI.runner - INFO - [Runner.init] seed last_seen chat=019a5993-f3d9-768c-50ed-7be44316e5f8 msg=019a5993-f40a-c8f5-630c-2dadb85bbb83
+2025-12-06 15:26:00 - StarVellAPI.runner - INFO - [Runner.poll] ===== cycle #2 =====
+2025-12-06 15:26:00 - StarVellAPI.runner - INFO - [Runner.poll] chat.json snapshot: chats=5
+2025-12-06 15:26:00 - StarVellAPI.runner - INFO - [Runner.poll] chat=019af396-a422-f45a-66eb-1cc484c2c0a1 unread=0 participants=['fondava (me)', 'fasasfsafasf'] lastMessage.id=019af3d0-fdc1-04bf-13cd-8ead45944238 type=DEFAULT createdAt=2025-12-06T16:19:11.298602+03:00 content='почему не видно мои сообщения'
+2025-12-06 15:26:00 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a78d9-4c9b-3605-19a1-b9ca65840409 unread=0 participants=['fondava (me)', 'fondav4ikk'] lastMessage.id=019a9727-b2fb-0d07-49ab-46eebd19ba09 type=DEFAULT createdAt=2025-11-18T16:29:12.701538+03:00 content='fasfasasfasf'
+2025-12-06 15:26:00 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a766a-b10a-be09-8df9-88cd142cf3cc unread=0 participants=['Def2', 'fondava (me)'] lastMessage.id=019a76f2-1190-ecf6-c989-d004d15ee24a type=DEFAULT createdAt=2025-11-12T10:22:47.057711+03:00 content='ку'
+2025-12-06 15:26:00 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a5ce4-2b4d-2095-5199-9dc3ff90c28a unread=0 participants=['injirka', 'fondava (me)'] lastMessage.id=019a5ce4-f30a-aca7-f82e-362e698a3219 type=DEFAULT createdAt=2025-11-07T08:58:19.658+03:00 content='Ваше предложение (https://starvell.com/offers/78342) было удалено по причине: "2'
+2025-12-06 15:26:00 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a5993-f3d9-768c-50ed-7be44316e5f8 unread=0 participants=['STARVELL', 'fondava (me)'] lastMessage.id=019a5993-f40a-c8f5-630c-2dadb85bbb83 type=DEFAULT createdAt=2025-11-06T17:30:59.85+03:00 content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове'
+2025-12-06 15:26:00 - StarVellAPI.runner - INFO - [Runner.poll] chat=019af396-a422-f45a-66eb-1cc484c2c0a1 api_last.id=019af3d0-fdc1-04bf-13cd-8ead45944238 type=DEFAULT createdAt=2025-12-06T13:19:11.298Z content='почему не видно мои сообщения' last_seen=019af3d0-fdc1-04bf-13cd-8ead45944238 unread=0
+2025-12-06 15:26:00 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019af396-a422-f45a-66eb-1cc484c2c0a1 scan_skip (no unread & no id diff)
+2025-12-06 15:26:00 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a78d9-4c9b-3605-19a1-b9ca65840409 api_last.id=019a9727-b2fb-0d07-49ab-46eebd19ba09 type=DEFAULT createdAt=2025-11-18T13:29:12.701Z content='fasfasasfasf' last_seen=019a9727-b2fb-0d07-49ab-46eebd19ba09 unread=0
+2025-12-06 15:26:00 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a78d9-4c9b-3605-19a1-b9ca65840409 scan_skip (no unread & no id diff)
+2025-12-06 15:26:00 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a766a-b10a-be09-8df9-88cd142cf3cc api_last.id=019a76f2-1190-ecf6-c989-d004d15ee24a type=DEFAULT createdAt=2025-11-12T07:22:47.057Z content='ку' last_seen=019a76f2-1190-ecf6-c989-d004d15ee24a unread=0
+2025-12-06 15:26:00 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a766a-b10a-be09-8df9-88cd142cf3cc scan_skip (no unread & no id diff)
+2025-12-06 15:26:01 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a5ce4-2b4d-2095-5199-9dc3ff90c28a api_last.id=019a5ce4-f30a-aca7-f82e-362e698a3219 type=DEFAULT createdAt=2025-11-07T05:58:19.658Z content='Ваше предложение (https://starvell.com/offers/78342) было удалено по причине: "2' last_seen=019a5ce4-f30a-aca7-f82e-362e698a3219 unread=0
+2025-12-06 15:26:01 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a5ce4-2b4d-2095-5199-9dc3ff90c28a scan_skip (no unread & no id diff)
+2025-12-06 15:26:01 - StarVellAPI.runner - INFO - [Runner.poll] chat=019a5993-f3d9-768c-50ed-7be44316e5f8 api_last.id=019a5993-f40a-c8f5-630c-2dadb85bbb83 type=DEFAULT createdAt=2025-11-06T14:30:59.850Z content='Также иногда мошенники присылают поддельные скриншоты "оплаты". Напоминаем: дове' last_seen=019a5993-f40a-c8f5-630c-2dadb85bbb83 unread=0
+2025-12-06 15:26:01 - StarVellAPI.runner - DEBUG - [Runner.poll] chat=019a5993-f3d9-768c-50ed-7be44316e5f8 scan_skip (no unread & no id diff)
+2025-12-06 15:30:48 - StarVellBot.aiogram - INFO - activation_password loaded: set
+2025-12-06 15:31:03 - StarVellAPI.runner - ERROR - Ошибка Runner: Message.__init__() missing 4 required positional arguments: 'content', 'author', 'chat_id', and 'created_at'
+2025-12-06 15:34:48 - StarVellAPI.runner - INFO - [Runner] init ok (me=100920/fondava)
+2025-12-06 15:34:48 - StarVellBot.aiogram - INFO - activation_password loaded: set
+2025-12-06 15:34:49 - StarVellAPI.runner - INFO - Найдено чатов: 5
